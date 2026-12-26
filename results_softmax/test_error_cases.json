@@ -1,0 +1,1664 @@
+{
+  "perfect_case": [
+    {
+      "text": "你好，我想吃美食街，帮我推荐一个人均消费在50-100元的餐馆，谢谢。",
+      "gold_da": [
+        "General+greet+none",
+        "General+thank+none",
+        "Inform+餐馆+人均消费",
+        "Inform+餐馆+推荐菜",
+        "Request+餐馆+名称"
+      ],
+      "pred_da": [
+        "General+greet+none",
+        "General+thank+none",
+        "Inform+餐馆+人均消费",
+        "Inform+餐馆+推荐菜",
+        "Request+餐馆+名称"
+      ],
+      "gold_intent_ids": [
+        1,
+        2,
+        52,
+        54,
+        115
+      ],
+      "pred_intent_ids": [
+        1,
+        2,
+        52,
+        54,
+        115
+      ],
+      "gold_slots": [
+        {
+          "slot_type": "餐馆-推荐菜",
+          "start": 6,
+          "end": 9,
+          "value": "美食街"
+        },
+        {
+          "slot_type": "餐馆-人均消费",
+          "start": 21,
+          "end": 28,
+          "value": "50-100元"
+        }
+      ],
+      "pred_slots": [
+        {
+          "slot_type": "餐馆-推荐菜",
+          "start": 6,
+          "end": 9,
+          "value": "美食街"
+        },
+        {
+          "slot_type": "餐馆-人均消费",
+          "start": 21,
+          "end": 28,
+          "value": "50-100元"
+        }
+      ],
+      "dialogue_id": "2303",
+      "turn_id": 0,
+      "da_exact": true,
+      "slot_exact": true
+    },
+    {
+      "text": "你好，可以帮我安排一个人均消费50-100元，能吃到香椿炒鸡蛋的餐馆吗？",
+      "gold_da": [
+        "General+greet+none",
+        "Inform+餐馆+人均消费",
+        "Inform+餐馆+推荐菜",
+        "Request+餐馆+名称"
+      ],
+      "pred_da": [
+        "General+greet+none",
+        "Inform+餐馆+人均消费",
+        "Inform+餐馆+推荐菜",
+        "Request+餐馆+名称"
+      ],
+      "gold_intent_ids": [
+        1,
+        52,
+        54,
+        115
+      ],
+      "pred_intent_ids": [
+        1,
+        52,
+        54,
+        115
+      ],
+      "gold_slots": [
+        {
+          "slot_type": "餐馆-人均消费",
+          "start": 15,
+          "end": 22,
+          "value": "50-100元"
+        },
+        {
+          "slot_type": "餐馆-推荐菜",
+          "start": 26,
+          "end": 31,
+          "value": "香椿炒鸡蛋"
+        }
+      ],
+      "pred_slots": [
+        {
+          "slot_type": "餐馆-人均消费",
+          "start": 15,
+          "end": 22,
+          "value": "50-100元"
+        },
+        {
+          "slot_type": "餐馆-推荐菜",
+          "start": 26,
+          "end": 31,
+          "value": "香椿炒鸡蛋"
+        }
+      ],
+      "dialogue_id": "9127",
+      "turn_id": 0,
+      "da_exact": true,
+      "slot_exact": true
+    },
+    {
+      "text": "你好，给我推荐一个评分是5分，价格在100-200元的酒店。",
+      "gold_da": [
+        "General+greet+none",
+        "Inform+酒店+价格",
+        "Inform+酒店+评分",
+        "Request+酒店+名称"
+      ],
+      "pred_da": [
+        "General+greet+none",
+        "Inform+酒店+价格",
+        "Inform+酒店+评分",
+        "Request+酒店+名称"
+      ],
+      "gold_intent_ids": [
+        1,
+        11,
+        13,
+        70
+      ],
+      "pred_intent_ids": [
+        1,
+        11,
+        13,
+        70
+      ],
+      "gold_slots": [
+        {
+          "slot_type": "酒店-评分",
+          "start": 12,
+          "end": 14,
+          "value": "5分"
+        },
+        {
+          "slot_type": "酒店-价格",
+          "start": 18,
+          "end": 26,
+          "value": "100-200元"
+        }
+      ],
+      "pred_slots": [
+        {
+          "slot_type": "酒店-评分",
+          "start": 12,
+          "end": 14,
+          "value": "5分"
+        },
+        {
+          "slot_type": "酒店-价格",
+          "start": 18,
+          "end": 26,
+          "value": "100-200元"
+        }
+      ],
+      "dialogue_id": "4666",
+      "turn_id": 0,
+      "da_exact": true,
+      "slot_exact": true
+    },
+    {
+      "text": "给我推荐一个评分在4.5分以上，游玩时间在2小时 - 3小时的免费景点。",
+      "gold_da": [
+        "Inform+景点+游玩时间",
+        "Inform+景点+评分",
+        "Inform+景点+门票",
+        "Request+景点+名称"
+      ],
+      "pred_da": [
+        "Inform+景点+游玩时间",
+        "Inform+景点+评分",
+        "Inform+景点+门票",
+        "Request+景点+名称"
+      ],
+      "gold_intent_ids": [
+        8,
+        9,
+        10,
+        60
+      ],
+      "pred_intent_ids": [
+        8,
+        9,
+        10,
+        60
+      ],
+      "gold_slots": [
+        {
+          "slot_type": "景点-评分",
+          "start": 9,
+          "end": 15,
+          "value": "4.5分以上"
+        },
+        {
+          "slot_type": "景点-游玩时间",
+          "start": 21,
+          "end": 30,
+          "value": "2小时 - 3小时"
+        },
+        {
+          "slot_type": "景点-门票",
+          "start": 31,
+          "end": 33,
+          "value": "免费"
+        }
+      ],
+      "pred_slots": [
+        {
+          "slot_type": "景点-评分",
+          "start": 9,
+          "end": 15,
+          "value": "4.5分以上"
+        },
+        {
+          "slot_type": "景点-游玩时间",
+          "start": 21,
+          "end": 30,
+          "value": "2小时 - 3小时"
+        },
+        {
+          "slot_type": "景点-门票",
+          "start": 31,
+          "end": 33,
+          "value": "免费"
+        }
+      ],
+      "dialogue_id": "4666",
+      "turn_id": 4,
+      "da_exact": true,
+      "slot_exact": true
+    },
+    {
+      "text": "我和几个小伙伴打算去骑行，给我推荐一个经济型的酒店吧，酒店最好有健身房。",
+      "gold_da": [
+        "Inform+酒店+酒店类型",
+        "Inform+酒店+酒店设施-健身房",
+        "Request+酒店+名称"
+      ],
+      "pred_da": [
+        "Inform+酒店+酒店类型",
+        "Inform+酒店+酒店设施-健身房",
+        "Request+酒店+名称"
+      ],
+      "gold_intent_ids": [
+        14,
+        19,
+        70
+      ],
+      "pred_intent_ids": [
+        14,
+        19,
+        70
+      ],
+      "gold_slots": [
+        {
+          "slot_type": "酒店-酒店类型",
+          "start": 19,
+          "end": 22,
+          "value": "经济型"
+        },
+        {
+          "slot_type": "酒店-酒店设施-健身房",
+          "start": 32,
+          "end": 35,
+          "value": "健身房"
+        }
+      ],
+      "pred_slots": [
+        {
+          "slot_type": "酒店-酒店类型",
+          "start": 19,
+          "end": 22,
+          "value": "经济型"
+        },
+        {
+          "slot_type": "酒店-酒店设施-健身房",
+          "start": 32,
+          "end": 35,
+          "value": "健身房"
+        }
+      ],
+      "dialogue_id": "8412",
+      "turn_id": 0,
+      "da_exact": true,
+      "slot_exact": true
+    }
+  ],
+  "slot_boundary_or_value_error": [
+    {
+      "text": "北京布提克精品酒店酒店是什么类型，有健身房吗？",
+      "gold_da": [
+        "Inform+酒店+名称",
+        "Inform+酒店+酒店设施-健身房",
+        "Request+酒店+酒店类型"
+      ],
+      "pred_da": [
+        "Inform+酒店+名称",
+        "Request+酒店+酒店类型"
+      ],
+      "gold_intent_ids": [
+        12,
+        19,
+        76
+      ],
+      "pred_intent_ids": [
+        12,
+        76
+      ],
+      "gold_slots": [
+        {
+          "slot_type": "酒店-名称",
+          "start": 0,
+          "end": 9,
+          "value": "北京布提克精品酒店"
+        },
+        {
+          "slot_type": "酒店-酒店设施-健身房",
+          "start": 11,
+          "end": 12,
+          "value": "是"
+        }
+      ],
+      "pred_slots": [
+        {
+          "slot_type": "酒店-名称",
+          "start": 0,
+          "end": 9,
+          "value": "北京布提克精品酒店"
+        }
+      ],
+      "dialogue_id": "4666",
+      "turn_id": 2,
+      "da_exact": false,
+      "slot_exact": false
+    },
+    {
+      "text": "把这样吧，还是找经济型的酒店，没健身房也行，别太贵了。",
+      "gold_da": [
+        "Inform+酒店+酒店类型",
+        "Inform+酒店+酒店设施-健身房",
+        "Request+酒店+名称"
+      ],
+      "pred_da": [
+        "Inform+酒店+酒店类型",
+        "Inform+酒店+酒店设施-健身房",
+        "Request+酒店+名称"
+      ],
+      "gold_intent_ids": [
+        14,
+        19,
+        70
+      ],
+      "pred_intent_ids": [
+        14,
+        19,
+        70
+      ],
+      "gold_slots": [
+        {
+          "slot_type": "酒店-酒店类型",
+          "start": 8,
+          "end": 11,
+          "value": "经济型"
+        }
+      ],
+      "pred_slots": [
+        {
+          "slot_type": "酒店-酒店设施-健身房",
+          "start": 6,
+          "end": 7,
+          "value": "是"
+        },
+        {
+          "slot_type": "酒店-酒店类型",
+          "start": 8,
+          "end": 11,
+          "value": "经济型"
+        }
+      ],
+      "dialogue_id": "8412",
+      "turn_id": 2,
+      "da_exact": true,
+      "slot_exact": false
+    },
+    {
+      "text": "那太好了，我看我还是选一个好好跟朋友玩玩吧，这些景点哪一个是免费的可以玩0.5小时 - 1小时，评分为4.5分的以上的景点啊?",
+      "gold_da": [
+        "Inform+景点+游玩时间",
+        "Inform+景点+评分",
+        "Inform+景点+门票",
+        "Request+景点+名称"
+      ],
+      "pred_da": [
+        "Inform+景点+游玩时间",
+        "Inform+景点+评分",
+        "Inform+景点+门票",
+        "Select+景点+源领域"
+      ],
+      "gold_intent_ids": [
+        8,
+        9,
+        10,
+        60
+      ],
+      "pred_intent_ids": [
+        8,
+        9,
+        10,
+        124
+      ],
+      "gold_slots": [
+        {
+          "slot_type": "景点-门票",
+          "start": 30,
+          "end": 32,
+          "value": "免费"
+        },
+        {
+          "slot_type": "景点-游玩时间",
+          "start": 36,
+          "end": 47,
+          "value": "0.5小时 - 1小时"
+        }
+      ],
+      "pred_slots": [
+        {
+          "slot_type": "景点-门票",
+          "start": 30,
+          "end": 32,
+          "value": "免费"
+        },
+        {
+          "slot_type": "景点-游玩时间",
+          "start": 36,
+          "end": 47,
+          "value": "0.5小时 - 1小时"
+        },
+        {
+          "slot_type": "景点-评分",
+          "start": 51,
+          "end": 55,
+          "value": "4.5分"
+        }
+      ],
+      "dialogue_id": "8128",
+      "turn_id": 6,
+      "da_exact": false,
+      "slot_exact": false
+    },
+    {
+      "text": "您好，明天老妈来看我，想找一家最低价格是200-300元的、提供wifi的酒店住下，帮我找一家，告诉我电话，看看周边有什么餐馆，我考虑一下。谢了。",
+      "gold_da": [
+        "General+greet+none",
+        "General+thank+none",
+        "Inform+酒店+价格",
+        "Inform+酒店+酒店设施-所有房间提供wifi",
+        "Request+酒店+名称",
+        "Request+酒店+周边餐馆",
+        "Request+酒店+电话"
+      ],
+      "pred_da": [
+        "General+greet+none",
+        "General+thank+none",
+        "Inform+酒店+价格",
+        "Request+酒店+名称",
+        "Request+酒店+周边餐馆",
+        "Request+酒店+电话"
+      ],
+      "gold_intent_ids": [
+        1,
+        2,
+        11,
+        31,
+        70,
+        72,
+        74
+      ],
+      "pred_intent_ids": [
+        1,
+        2,
+        11,
+        70,
+        72,
+        74
+      ],
+      "gold_slots": [
+        {
+          "slot_type": "酒店-酒店设施-所有房间提供wifi",
+          "start": 19,
+          "end": 20,
+          "value": "是"
+        },
+        {
+          "slot_type": "酒店-价格",
+          "start": 20,
+          "end": 28,
+          "value": "200-300元"
+        }
+      ],
+      "pred_slots": [
+        {
+          "slot_type": "酒店-酒店设施-宽带上网",
+          "start": 19,
+          "end": 20,
+          "value": "是"
+        },
+        {
+          "slot_type": "酒店-价格",
+          "start": 20,
+          "end": 28,
+          "value": "200-300元"
+        }
+      ],
+      "dialogue_id": "10838",
+      "turn_id": 0,
+      "da_exact": false,
+      "slot_exact": false
+    },
+    {
+      "text": "这里真是吃货的天堂啊，明天我想换一个酒店住宿，麻烦你帮我寻找一个评分是5分，提供吹风机的酒店吧。",
+      "gold_da": [
+        "Inform+酒店+评分",
+        "Inform+酒店+酒店设施-吹风机",
+        "Request+酒店+名称"
+      ],
+      "pred_da": [
+        "Inform+酒店+评分",
+        "Inform+酒店+酒店设施-吹风机",
+        "Request+酒店+名称"
+      ],
+      "gold_intent_ids": [
+        13,
+        25,
+        70
+      ],
+      "pred_intent_ids": [
+        13,
+        25,
+        70
+      ],
+      "gold_slots": [
+        {
+          "slot_type": "酒店-酒店设施-吹风机",
+          "start": 3,
+          "end": 4,
+          "value": "是"
+        },
+        {
+          "slot_type": "酒店-评分",
+          "start": 35,
+          "end": 37,
+          "value": "5分"
+        }
+      ],
+      "pred_slots": [
+        {
+          "slot_type": "酒店-酒店设施-吹风机",
+          "start": 3,
+          "end": 4,
+          "value": "是"
+        },
+        {
+          "slot_type": "酒店-酒店设施-吹风机",
+          "start": 34,
+          "end": 35,
+          "value": "是"
+        },
+        {
+          "slot_type": "酒店-评分",
+          "start": 35,
+          "end": 37,
+          "value": "5分"
+        }
+      ],
+      "dialogue_id": "11729",
+      "turn_id": 16,
+      "da_exact": true,
+      "slot_exact": false
+    },
+    {
+      "text": "累了一天，想找个酒店休息，再给我推荐一家评分是4.5分以上，提供wifi的酒店。",
+      "gold_da": [
+        "Inform+酒店+评分",
+        "Inform+酒店+酒店设施-公共区域和部分房间提供wifi"
+      ],
+      "pred_da": [
+        "Inform+酒店+评分",
+        "Request+酒店+名称"
+      ],
+      "gold_intent_ids": [
+        13,
+        22
+      ],
+      "pred_intent_ids": [
+        13,
+        70
+      ],
+      "gold_slots": [
+        {
+          "slot_type": "酒店-酒店设施-公共区域和部分房间提供wifi",
+          "start": 22,
+          "end": 23,
+          "value": "是"
+        },
+        {
+          "slot_type": "酒店-评分",
+          "start": 23,
+          "end": 29,
+          "value": "4.5分以上"
+        }
+      ],
+      "pred_slots": [
+        {
+          "slot_type": "酒店-酒店设施-酒店各处提供wifi",
+          "start": 22,
+          "end": 23,
+          "value": "是"
+        },
+        {
+          "slot_type": "酒店-评分",
+          "start": 23,
+          "end": 29,
+          "value": "4.5分以上"
+        }
+      ],
+      "dialogue_id": "6091",
+      "turn_id": 8,
+      "da_exact": false,
+      "slot_exact": false
+    },
+    {
+      "text": "那么在雅悦酒店(北京西直门店)周边的景点中，有评分是4分以上，门票100-150元的景点吗？",
+      "gold_da": [
+        "Inform+景点+评分",
+        "Inform+景点+门票",
+        "Request+景点+周边景点"
+      ],
+      "pred_da": [
+        "Inform+景点+评分",
+        "Inform+景点+门票",
+        "Inform+酒店+名称",
+        "Select+景点+源领域"
+      ],
+      "gold_intent_ids": [
+        9,
+        10,
+        61
+      ],
+      "pred_intent_ids": [
+        9,
+        10,
+        12,
+        124
+      ],
+      "gold_slots": [
+        {
+          "slot_type": "景点-评分",
+          "start": 26,
+          "end": 30,
+          "value": "4分以上"
+        },
+        {
+          "slot_type": "景点-门票",
+          "start": 33,
+          "end": 41,
+          "value": "100-150元"
+        }
+      ],
+      "pred_slots": [
+        {
+          "slot_type": "酒店-名称",
+          "start": 3,
+          "end": 15,
+          "value": "雅悦酒店(北京西直门店)"
+        },
+        {
+          "slot_type": "景点-评分",
+          "start": 26,
+          "end": 30,
+          "value": "4分以上"
+        },
+        {
+          "slot_type": "景点-门票",
+          "start": 33,
+          "end": 41,
+          "value": "100-150元"
+        }
+      ],
+      "dialogue_id": "10496",
+      "turn_id": 12,
+      "da_exact": false,
+      "slot_exact": false
+    },
+    {
+      "text": "好的，给我推荐一家经济型有室内游泳设施的酒店。",
+      "gold_da": [
+        "Inform+酒店+酒店类型",
+        "Inform+酒店+酒店设施-室内游泳池"
+      ],
+      "pred_da": [
+        "Inform+酒店+酒店类型",
+        "Inform+酒店+酒店设施-室内游泳池",
+        "Request+酒店+名称"
+      ],
+      "gold_intent_ids": [
+        14,
+        28
+      ],
+      "pred_intent_ids": [
+        14,
+        28,
+        70
+      ],
+      "gold_slots": [
+        {
+          "slot_type": "酒店-酒店类型",
+          "start": 9,
+          "end": 12,
+          "value": "经济型"
+        }
+      ],
+      "pred_slots": [
+        {
+          "slot_type": "酒店-酒店类型",
+          "start": 9,
+          "end": 12,
+          "value": "经济型"
+        },
+        {
+          "slot_type": "酒店-酒店设施-室内游泳池",
+          "start": 13,
+          "end": 18,
+          "value": "室内游泳设"
+        }
+      ],
+      "dialogue_id": "24",
+      "turn_id": 4,
+      "da_exact": false,
+      "slot_exact": false
+    }
+  ],
+  "unmatched_gold_value": [
+    {
+      "text": "哦，有没有提供的酒店？",
+      "gold_da": [
+        "Inform+酒店+酒店设施-免费市内电话"
+      ],
+      "pred_da": [],
+      "gold_intent_ids": [
+        21
+      ],
+      "pred_intent_ids": [],
+      "gold_slots": [],
+      "pred_slots": [],
+      "dialogue_id": "7",
+      "turn_id": 4,
+      "da_exact": false,
+      "slot_exact": true
+    },
+    {
+      "text": "好的，我想找一个免票价费的景点，帮我推荐下。",
+      "gold_da": [
+        "Inform+景点+门票",
+        "Request+景点+名称"
+      ],
+      "pred_da": [
+        "Inform+景点+门票",
+        "Request+景点+名称"
+      ],
+      "gold_intent_ids": [
+        10,
+        60
+      ],
+      "pred_intent_ids": [
+        10,
+        60
+      ],
+      "gold_slots": [],
+      "pred_slots": [],
+      "dialogue_id": "10582",
+      "turn_id": 12,
+      "da_exact": true,
+      "slot_exact": true
+    },
+    {
+      "text": "不好意思，九鼎周边 评分价格是3--0-",
+      "gold_da": [
+        "Inform+酒店+评分",
+        "Request+景点+名称"
+      ],
+      "pred_da": [
+        "Inform+餐馆+名称"
+      ],
+      "gold_intent_ids": [
+        13,
+        60
+      ],
+      "pred_intent_ids": [
+        53
+      ],
+      "gold_slots": [],
+      "pred_slots": [
+        {
+          "slot_type": "餐馆-名称",
+          "start": 5,
+          "end": 7,
+          "value": "九鼎"
+        }
+      ],
+      "dialogue_id": "10463",
+      "turn_id": 2,
+      "da_exact": false,
+      "slot_exact": false
+    },
+    {
+      "text": "你好，中午不知道吃啥了，想随便吃一口，能帮忙找一个人均消费50元一下的餐馆吗？",
+      "gold_da": [
+        "General+greet+none",
+        "Inform+餐馆+人均消费",
+        "Request+餐馆+名称"
+      ],
+      "pred_da": [
+        "General+greet+none",
+        "Inform+餐馆+人均消费",
+        "Request+餐馆+名称"
+      ],
+      "gold_intent_ids": [
+        1,
+        52,
+        115
+      ],
+      "pred_intent_ids": [
+        1,
+        52,
+        115
+      ],
+      "gold_slots": [],
+      "pred_slots": [],
+      "dialogue_id": "11023",
+      "turn_id": 0,
+      "da_exact": true,
+      "slot_exact": true
+    },
+    {
+      "text": "帮我看看有没有游玩时间在0.5-1小时的景点？",
+      "gold_da": [
+        "Inform+景点+游玩时间",
+        "Request+景点+名称"
+      ],
+      "pred_da": [
+        "Inform+景点+游玩时间",
+        "Request+景点+名称"
+      ],
+      "gold_intent_ids": [
+        8,
+        60
+      ],
+      "pred_intent_ids": [
+        8,
+        60
+      ],
+      "gold_slots": [],
+      "pred_slots": [],
+      "dialogue_id": "11188",
+      "turn_id": 6,
+      "da_exact": true,
+      "slot_exact": true
+    },
+    {
+      "text": "那好吧，就去这吧，知道它家人均消费是多少吗？",
+      "gold_da": [
+        "Inform+餐馆+评分",
+        "Request+餐馆+人均消费"
+      ],
+      "pred_da": [
+        "Request+餐馆+人均消费"
+      ],
+      "gold_intent_ids": [
+        55,
+        114
+      ],
+      "pred_intent_ids": [
+        114
+      ],
+      "gold_slots": [],
+      "pred_slots": [],
+      "dialogue_id": "12094",
+      "turn_id": 18,
+      "da_exact": false,
+      "slot_exact": true
+    },
+    {
+      "text": "你好，请给我推荐一个门票价格20-100元的景点游玩。",
+      "gold_da": [
+        "General+greet+none",
+        "Inform+景点+门票",
+        "Request+景点+名称"
+      ],
+      "pred_da": [
+        "General+greet+none",
+        "Inform+景点+门票",
+        "Request+景点+名称"
+      ],
+      "gold_intent_ids": [
+        1,
+        10,
+        60
+      ],
+      "pred_intent_ids": [
+        1,
+        10,
+        60
+      ],
+      "gold_slots": [],
+      "pred_slots": [
+        {
+          "slot_type": "景点-门票",
+          "start": 14,
+          "end": 21,
+          "value": "20-100元"
+        }
+      ],
+      "dialogue_id": "2445",
+      "turn_id": 0,
+      "da_exact": true,
+      "slot_exact": false
+    },
+    {
+      "text": "逛完景点我想找一家评分4.5分以的餐馆！",
+      "gold_da": [
+        "Inform+餐馆+评分",
+        "Request+餐馆+名称"
+      ],
+      "pred_da": [
+        "Inform+餐馆+评分",
+        "Request+餐馆+名称"
+      ],
+      "gold_intent_ids": [
+        55,
+        115
+      ],
+      "pred_intent_ids": [
+        55,
+        115
+      ],
+      "gold_slots": [],
+      "pred_slots": [],
+      "dialogue_id": "4025",
+      "turn_id": 6,
+      "da_exact": true,
+      "slot_exact": true
+    }
+  ],
+  "missing_da": [
+    {
+      "text": "他家周边有什么景点吗？",
+      "gold_da": [
+        "Request+餐馆+周边景点"
+      ],
+      "pred_da": [
+        "Request+酒店+周边景点"
+      ],
+      "gold_intent_ids": [
+        116
+      ],
+      "pred_intent_ids": [
+        71
+      ],
+      "gold_slots": [],
+      "pred_slots": [],
+      "dialogue_id": "2303",
+      "turn_id": 4,
+      "da_exact": false,
+      "slot_exact": true,
+      "missing_da": [
+        "Request+餐馆+周边景点"
+      ]
+    },
+    {
+      "text": "好的，电话和地址告诉我一下。",
+      "gold_da": [
+        "Request+景点+地址",
+        "Request+景点+电话"
+      ],
+      "pred_da": [],
+      "gold_intent_ids": [
+        64,
+        66
+      ],
+      "pred_intent_ids": [],
+      "gold_slots": [],
+      "pred_slots": [],
+      "dialogue_id": "2303",
+      "turn_id": 8,
+      "da_exact": false,
+      "slot_exact": true,
+      "missing_da": [
+        "Request+景点+地址",
+        "Request+景点+电话"
+      ]
+    },
+    {
+      "text": "北京布提克精品酒店酒店是什么类型，有健身房吗？",
+      "gold_da": [
+        "Inform+酒店+名称",
+        "Inform+酒店+酒店设施-健身房",
+        "Request+酒店+酒店类型"
+      ],
+      "pred_da": [
+        "Inform+酒店+名称",
+        "Request+酒店+酒店类型"
+      ],
+      "gold_intent_ids": [
+        12,
+        19,
+        76
+      ],
+      "pred_intent_ids": [
+        12,
+        76
+      ],
+      "gold_slots": [
+        {
+          "slot_type": "酒店-名称",
+          "start": 0,
+          "end": 9,
+          "value": "北京布提克精品酒店"
+        },
+        {
+          "slot_type": "酒店-酒店设施-健身房",
+          "start": 11,
+          "end": 12,
+          "value": "是"
+        }
+      ],
+      "pred_slots": [
+        {
+          "slot_type": "酒店-名称",
+          "start": 0,
+          "end": 9,
+          "value": "北京布提克精品酒店"
+        }
+      ],
+      "dialogue_id": "4666",
+      "turn_id": 2,
+      "da_exact": false,
+      "slot_exact": false,
+      "missing_da": [
+        "Inform+酒店+酒店设施-健身房"
+      ]
+    },
+    {
+      "text": "地址在哪，电话是多少？",
+      "gold_da": [
+        "Request+餐馆+名称",
+        "Request+餐馆+电话"
+      ],
+      "pred_da": [],
+      "gold_intent_ids": [
+        115,
+        121
+      ],
+      "pred_intent_ids": [],
+      "gold_slots": [],
+      "pred_slots": [],
+      "dialogue_id": "118",
+      "turn_id": 2,
+      "da_exact": false,
+      "slot_exact": true,
+      "missing_da": [
+        "Request+餐馆+名称",
+        "Request+餐馆+电话"
+      ]
+    },
+    {
+      "text": "毛主席纪念堂周边有没有可以住宿的酒店啊？周边吃饭方便吗？",
+      "gold_da": [
+        "Inform+景点+名称",
+        "Request+景点+周边景点",
+        "Request+景点+周边餐馆"
+      ],
+      "pred_da": [
+        "Inform+景点+名称",
+        "Request+景点+周边酒店",
+        "Request+景点+周边餐馆"
+      ],
+      "gold_intent_ids": [
+        7,
+        61,
+        63
+      ],
+      "pred_intent_ids": [
+        7,
+        62,
+        63
+      ],
+      "gold_slots": [
+        {
+          "slot_type": "景点-名称",
+          "start": 0,
+          "end": 6,
+          "value": "毛主席纪念堂"
+        }
+      ],
+      "pred_slots": [
+        {
+          "slot_type": "景点-名称",
+          "start": 0,
+          "end": 6,
+          "value": "毛主席纪念堂"
+        }
+      ],
+      "dialogue_id": "8412",
+      "turn_id": 8,
+      "da_exact": false,
+      "slot_exact": true,
+      "missing_da": [
+        "Request+景点+周边景点"
+      ]
+    },
+    {
+      "text": "那周边有啥可以游玩的景点呢？",
+      "gold_da": [
+        "Request+景点+周边景点"
+      ],
+      "pred_da": [],
+      "gold_intent_ids": [
+        61
+      ],
+      "pred_intent_ids": [],
+      "gold_slots": [],
+      "pred_slots": [],
+      "dialogue_id": "8412",
+      "turn_id": 10,
+      "da_exact": false,
+      "slot_exact": true,
+      "missing_da": [
+        "Request+景点+周边景点"
+      ]
+    },
+    {
+      "text": "这几家店有评分是5分的吗？",
+      "gold_da": [
+        "Inform+餐馆+评分",
+        "Select+餐馆+源领域"
+      ],
+      "pred_da": [
+        "Inform+餐馆+评分"
+      ],
+      "gold_intent_ids": [
+        55,
+        126
+      ],
+      "pred_intent_ids": [
+        55
+      ],
+      "gold_slots": [
+        {
+          "slot_type": "餐馆-评分",
+          "start": 8,
+          "end": 10,
+          "value": "5分"
+        }
+      ],
+      "pred_slots": [
+        {
+          "slot_type": "餐馆-评分",
+          "start": 8,
+          "end": 10,
+          "value": "5分"
+        }
+      ],
+      "dialogue_id": "8412",
+      "turn_id": 14,
+      "da_exact": false,
+      "slot_exact": true,
+      "missing_da": [
+        "Select+餐馆+源领域"
+      ]
+    },
+    {
+      "text": "好的，这里有人均消费100-150元，评分4.5分以上的吗？",
+      "gold_da": [
+        "Inform+餐馆+人均消费",
+        "Inform+餐馆+评分",
+        "Select+餐馆+源领域"
+      ],
+      "pred_da": [
+        "Inform+餐馆+人均消费",
+        "Inform+餐馆+评分",
+        "Request+餐馆+名称"
+      ],
+      "gold_intent_ids": [
+        52,
+        55,
+        126
+      ],
+      "pred_intent_ids": [
+        52,
+        55,
+        115
+      ],
+      "gold_slots": [
+        {
+          "slot_type": "餐馆-人均消费",
+          "start": 10,
+          "end": 18,
+          "value": "100-150元"
+        },
+        {
+          "slot_type": "餐馆-评分",
+          "start": 21,
+          "end": 27,
+          "value": "4.5分以上"
+        }
+      ],
+      "pred_slots": [
+        {
+          "slot_type": "餐馆-人均消费",
+          "start": 10,
+          "end": 18,
+          "value": "100-150元"
+        },
+        {
+          "slot_type": "餐馆-评分",
+          "start": 21,
+          "end": 27,
+          "value": "4.5分以上"
+        }
+      ],
+      "dialogue_id": "8412",
+      "turn_id": 26,
+      "da_exact": false,
+      "slot_exact": true,
+      "missing_da": [
+        "Select+餐馆+源领域"
+      ]
+    }
+  ],
+  "extra_da": [
+    {
+      "text": "他家周边有什么景点吗？",
+      "gold_da": [
+        "Request+餐馆+周边景点"
+      ],
+      "pred_da": [
+        "Request+酒店+周边景点"
+      ],
+      "gold_intent_ids": [
+        116
+      ],
+      "pred_intent_ids": [
+        71
+      ],
+      "gold_slots": [],
+      "pred_slots": [],
+      "dialogue_id": "2303",
+      "turn_id": 4,
+      "da_exact": false,
+      "slot_exact": true,
+      "extra_da": [
+        "Request+酒店+周边景点"
+      ]
+    },
+    {
+      "text": "我想吃生蚝，有评分在4分以上，人均消费50-100元的餐馆吗？",
+      "gold_da": [
+        "Inform+餐馆+人均消费",
+        "Inform+餐馆+推荐菜",
+        "Inform+餐馆+评分"
+      ],
+      "pred_da": [
+        "Inform+餐馆+人均消费",
+        "Inform+餐馆+推荐菜",
+        "Inform+餐馆+评分",
+        "Request+餐馆+名称"
+      ],
+      "gold_intent_ids": [
+        52,
+        54,
+        55
+      ],
+      "pred_intent_ids": [
+        52,
+        54,
+        55,
+        115
+      ],
+      "gold_slots": [
+        {
+          "slot_type": "餐馆-推荐菜",
+          "start": 3,
+          "end": 5,
+          "value": "生蚝"
+        },
+        {
+          "slot_type": "餐馆-评分",
+          "start": 10,
+          "end": 14,
+          "value": "4分以上"
+        },
+        {
+          "slot_type": "餐馆-人均消费",
+          "start": 19,
+          "end": 26,
+          "value": "50-100元"
+        }
+      ],
+      "pred_slots": [
+        {
+          "slot_type": "餐馆-推荐菜",
+          "start": 3,
+          "end": 5,
+          "value": "生蚝"
+        },
+        {
+          "slot_type": "餐馆-评分",
+          "start": 10,
+          "end": 14,
+          "value": "4分以上"
+        },
+        {
+          "slot_type": "餐馆-人均消费",
+          "start": 19,
+          "end": 26,
+          "value": "50-100元"
+        }
+      ],
+      "dialogue_id": "118",
+      "turn_id": 0,
+      "da_exact": false,
+      "slot_exact": true,
+      "extra_da": [
+        "Request+餐馆+名称"
+      ]
+    },
+    {
+      "text": "毛主席纪念堂周边有没有可以住宿的酒店啊？周边吃饭方便吗？",
+      "gold_da": [
+        "Inform+景点+名称",
+        "Request+景点+周边景点",
+        "Request+景点+周边餐馆"
+      ],
+      "pred_da": [
+        "Inform+景点+名称",
+        "Request+景点+周边酒店",
+        "Request+景点+周边餐馆"
+      ],
+      "gold_intent_ids": [
+        7,
+        61,
+        63
+      ],
+      "pred_intent_ids": [
+        7,
+        62,
+        63
+      ],
+      "gold_slots": [
+        {
+          "slot_type": "景点-名称",
+          "start": 0,
+          "end": 6,
+          "value": "毛主席纪念堂"
+        }
+      ],
+      "pred_slots": [
+        {
+          "slot_type": "景点-名称",
+          "start": 0,
+          "end": 6,
+          "value": "毛主席纪念堂"
+        }
+      ],
+      "dialogue_id": "8412",
+      "turn_id": 8,
+      "da_exact": false,
+      "slot_exact": true,
+      "extra_da": [
+        "Request+景点+周边酒店"
+      ]
+    },
+    {
+      "text": "好的，这里有人均消费100-150元，评分4.5分以上的吗？",
+      "gold_da": [
+        "Inform+餐馆+人均消费",
+        "Inform+餐馆+评分",
+        "Select+餐馆+源领域"
+      ],
+      "pred_da": [
+        "Inform+餐馆+人均消费",
+        "Inform+餐馆+评分",
+        "Request+餐馆+名称"
+      ],
+      "gold_intent_ids": [
+        52,
+        55,
+        126
+      ],
+      "pred_intent_ids": [
+        52,
+        55,
+        115
+      ],
+      "gold_slots": [
+        {
+          "slot_type": "餐馆-人均消费",
+          "start": 10,
+          "end": 18,
+          "value": "100-150元"
+        },
+        {
+          "slot_type": "餐馆-评分",
+          "start": 21,
+          "end": 27,
+          "value": "4.5分以上"
+        }
+      ],
+      "pred_slots": [
+        {
+          "slot_type": "餐馆-人均消费",
+          "start": 10,
+          "end": 18,
+          "value": "100-150元"
+        },
+        {
+          "slot_type": "餐馆-评分",
+          "start": 21,
+          "end": 27,
+          "value": "4.5分以上"
+        }
+      ],
+      "dialogue_id": "8412",
+      "turn_id": 26,
+      "da_exact": false,
+      "slot_exact": true,
+      "extra_da": [
+        "Request+餐馆+名称"
+      ]
+    },
+    {
+      "text": "行这个价格，那它属于什么类型的酒店，然后周边都有什么景点。",
+      "gold_da": [
+        "Request+酒店+周边景点",
+        "Request+酒店+酒店类型"
+      ],
+      "pred_da": [
+        "Request+酒店+价格",
+        "Request+酒店+周边景点",
+        "Request+酒店+酒店类型"
+      ],
+      "gold_intent_ids": [
+        71,
+        76
+      ],
+      "pred_intent_ids": [
+        69,
+        71,
+        76
+      ],
+      "gold_slots": [],
+      "pred_slots": [],
+      "dialogue_id": "7948",
+      "turn_id": 6,
+      "da_exact": false,
+      "slot_exact": true,
+      "extra_da": [
+        "Request+酒店+价格"
+      ]
+    },
+    {
+      "text": "那太好了，我看我还是选一个好好跟朋友玩玩吧，这些景点哪一个是免费的可以玩0.5小时 - 1小时，评分为4.5分的以上的景点啊?",
+      "gold_da": [
+        "Inform+景点+游玩时间",
+        "Inform+景点+评分",
+        "Inform+景点+门票",
+        "Request+景点+名称"
+      ],
+      "pred_da": [
+        "Inform+景点+游玩时间",
+        "Inform+景点+评分",
+        "Inform+景点+门票",
+        "Select+景点+源领域"
+      ],
+      "gold_intent_ids": [
+        8,
+        9,
+        10,
+        60
+      ],
+      "pred_intent_ids": [
+        8,
+        9,
+        10,
+        124
+      ],
+      "gold_slots": [
+        {
+          "slot_type": "景点-门票",
+          "start": 30,
+          "end": 32,
+          "value": "免费"
+        },
+        {
+          "slot_type": "景点-游玩时间",
+          "start": 36,
+          "end": 47,
+          "value": "0.5小时 - 1小时"
+        }
+      ],
+      "pred_slots": [
+        {
+          "slot_type": "景点-门票",
+          "start": 30,
+          "end": 32,
+          "value": "免费"
+        },
+        {
+          "slot_type": "景点-游玩时间",
+          "start": 36,
+          "end": 47,
+          "value": "0.5小时 - 1小时"
+        },
+        {
+          "slot_type": "景点-评分",
+          "start": 51,
+          "end": 55,
+          "value": "4.5分"
+        }
+      ],
+      "dialogue_id": "8128",
+      "turn_id": 6,
+      "da_exact": false,
+      "slot_exact": false,
+      "extra_da": [
+        "Select+景点+源领域"
+      ]
+    },
+    {
+      "text": "太可惜了，我还打算在酒店周边找一个人均消费50-100元，评分4.5分以上，能吃到凤爪的餐馆呢，你现在有什么好建议吗？",
+      "gold_da": [
+        "Inform+餐馆+人均消费",
+        "Inform+餐馆+推荐菜",
+        "Inform+餐馆+评分"
+      ],
+      "pred_da": [
+        "Inform+餐馆+人均消费",
+        "Inform+餐馆+推荐菜",
+        "Inform+餐馆+评分",
+        "Select+餐馆+源领域"
+      ],
+      "gold_intent_ids": [
+        52,
+        54,
+        55
+      ],
+      "pred_intent_ids": [
+        52,
+        54,
+        55,
+        126
+      ],
+      "gold_slots": [
+        {
+          "slot_type": "餐馆-人均消费",
+          "start": 21,
+          "end": 28,
+          "value": "50-100元"
+        },
+        {
+          "slot_type": "餐馆-评分",
+          "start": 31,
+          "end": 37,
+          "value": "4.5分以上"
+        },
+        {
+          "slot_type": "餐馆-推荐菜",
+          "start": 41,
+          "end": 43,
+          "value": "凤爪"
+        }
+      ],
+      "pred_slots": [
+        {
+          "slot_type": "餐馆-人均消费",
+          "start": 21,
+          "end": 28,
+          "value": "50-100元"
+        },
+        {
+          "slot_type": "餐馆-评分",
+          "start": 31,
+          "end": 37,
+          "value": "4.5分以上"
+        },
+        {
+          "slot_type": "餐馆-推荐菜",
+          "start": 41,
+          "end": 43,
+          "value": "凤爪"
+        }
+      ],
+      "dialogue_id": "11729",
+      "turn_id": 22,
+      "da_exact": false,
+      "slot_exact": true,
+      "extra_da": [
+        "Select+餐馆+源领域"
+      ]
+    },
+    {
+      "text": "行，就他家吧，附近有什么酒店吗？还有地址也一起给我发过来吧。",
+      "gold_da": [
+        "Request+景点+周边酒店",
+        "Request+景点+地址"
+      ],
+      "pred_da": [
+        "Request+餐馆+周边酒店",
+        "Request+餐馆+地址"
+      ],
+      "gold_intent_ids": [
+        62,
+        64
+      ],
+      "pred_intent_ids": [
+        117,
+        119
+      ],
+      "gold_slots": [],
+      "pred_slots": [],
+      "dialogue_id": "7",
+      "turn_id": 16,
+      "da_exact": false,
+      "slot_exact": true,
+      "extra_da": [
+        "Request+餐馆+周边酒店",
+        "Request+餐馆+地址"
+      ]
+    }
+  ]
+}

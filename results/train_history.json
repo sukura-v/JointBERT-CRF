@@ -1,0 +1,83 @@
+{
+  "args": {
+    "model_name_or_path": "E:\\JointBERT-CRF\\models\\bert-base-chinese",
+    "output_dir": "E:\\JointBERT-CRF\\checkpoints",
+    "results_dir": "E:\\JointBERT-CRF\\results",
+    "epochs": 4,
+    "batch_size": 64,
+    "eval_batch_size": 128,
+    "max_len": 128,
+    "lr_bert": 3e-05,
+    "lr_head": 0.0005,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "max_grad_norm": 1.0,
+    "da_loss_weight": 1.0,
+    "slot_loss_weight": 1.0,
+    "dropout": 0.1,
+    "threshold": 0.5,
+    "tune_threshold": true,
+    "seed": 42,
+    "log_steps": 50,
+    "max_train_samples": 0,
+    "num_workers": 0,
+    "fp32": false
+  },
+  "best_epoch": 4,
+  "best_val_joint_score": 0.9672311348342848,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.3916101345195916,
+      "train_da_loss": 0.07821736745873967,
+      "train_slot_loss": 0.3133927668150081,
+      "val_da_micro_f1": 0.9032074613284804,
+      "val_da_macro_f1": 0.3872200780449452,
+      "val_da_exact_match": 0.7268857886025065,
+      "val_slot_entity_f1": 0.962482513035737,
+      "val_slot_exact_match": 0.9501064081343107,
+      "val_joint_score": 0.9328449871821087,
+      "epoch_seconds": 170.1
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.02828519374520442,
+      "train_da_loss": 0.008777782448294524,
+      "train_slot_loss": 0.019507411256815193,
+      "val_da_micro_f1": 0.946301815226226,
+      "val_da_macro_f1": 0.521820526246897,
+      "val_da_exact_match": 0.83920548593048,
+      "val_slot_entity_f1": 0.9756343895972732,
+      "val_slot_exact_match": 0.9685504847481674,
+      "val_joint_score": 0.9609681024117496,
+      "epoch_seconds": 150.8
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.019414303483852268,
+      "train_da_loss": 0.006237908405761074,
+      "train_slot_loss": 0.013176395106579534,
+      "val_da_micro_f1": 0.9504555501644294,
+      "val_da_macro_f1": 0.6364990349294561,
+      "val_da_exact_match": 0.8555213998581225,
+      "val_slot_entity_f1": 0.9827454960669881,
+      "val_slot_exact_match": 0.9772995980137148,
+      "val_joint_score": 0.9666005231157088,
+      "epoch_seconds": 160.1
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.014494331756865556,
+      "train_da_loss": 0.0053548133282097805,
+      "train_slot_loss": 0.009139518427248942,
+      "val_da_micro_f1": 0.9524734315153478,
+      "val_da_macro_f1": 0.6461155345975959,
+      "val_da_exact_match": 0.8569401749822653,
+      "val_slot_entity_f1": 0.9819888381532217,
+      "val_slot_exact_match": 0.975880822889572,
+      "val_joint_score": 0.9672311348342848,
+      "epoch_seconds": 191.0
+    }
+  ],
+  "train_time_seconds": 675.3
+}

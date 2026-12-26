@@ -1,0 +1,22 @@
+# 虚拟环境与缓存
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# 本地助手记忆与临时文件
+.workbuddy-ai/
+*.tmp
+*.log
+
+# 模型权重文件与预训练参数（单个 ~390MB，超出 GitHub 100MB 单文件限制）
+models/
+checkpoints/*.pt
+checkpoints_softmax/
+
+# CrossWOZ 原始对话大文件（train.json 约 372MB）；保留词表、数据库与 data/processed 以便开箱复现
+data/raw/*.json
+!data/raw/usr_da_voc.json
+!data/raw/sys_da_voc.json
+data/raw/*.zip

@@ -1,0 +1,11 @@
+# Python 3.11（PyTorch 需匹配本机 CUDA；CPU 安装可去掉 cu126 源）
+torch>=2.1
+transformers>=4.40
+numpy>=1.24,<2
+tokenizers>=0.19
+safetensors>=0.4
+fsspec>=2023.1
+matplotlib>=3.7
+pytest>=7.0
+# 可选：用于交叉核对 BIO 指标
+seqeval>=1.2

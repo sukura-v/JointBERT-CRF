@@ -1,0 +1,2489 @@
+{
+  "usr": {
+    "role": "usr",
+    "domains": [
+      "bye",
+      "greet",
+      "thank",
+      "出租",
+      "地铁",
+      "景点",
+      "酒店",
+      "餐馆"
+    ],
+    "domain_counts": {
+      "餐馆": 31705,
+      "景点": 31305,
+      "酒店": 29745,
+      "thank": 7264,
+      "greet": 5477,
+      "出租": 3482,
+      "地铁": 3326,
+      "bye": 366
+    },
+    "intents": [
+      "General",
+      "Inform",
+      "Request",
+      "Select"
+    ],
+    "intent_counts": {
+      "Inform": 49529,
+      "Request": 47295,
+      "General": 13107,
+      "Select": 2739
+    },
+    "da_labels": [
+      "General+bye+none",
+      "General+greet+none",
+      "General+thank+none",
+      "Inform+出租+出发地",
+      "Inform+出租+目的地",
+      "Inform+地铁+出发地",
+      "Inform+地铁+目的地",
+      "Inform+景点+名称",
+      "Inform+景点+游玩时间",
+      "Inform+景点+评分",
+      "Inform+景点+门票",
+      "Inform+酒店+价格",
+      "Inform+酒店+名称",
+      "Inform+酒店+评分",
+      "Inform+酒店+酒店类型",
+      "Inform+酒店+酒店设施-24小时热水",
+      "Inform+酒店+酒店设施-SPA",
+      "Inform+酒店+酒店设施-中式餐厅",
+      "Inform+酒店+酒店设施-会议室",
+      "Inform+酒店+酒店设施-健身房",
+      "Inform+酒店+酒店设施-免费国内长途电话",
+      "Inform+酒店+酒店设施-免费市内电话",
+      "Inform+酒店+酒店设施-公共区域和部分房间提供wifi",
+      "Inform+酒店+酒店设施-公共区域提供wifi",
+      "Inform+酒店+酒店设施-叫醒服务",
+      "Inform+酒店+酒店设施-吹风机",
+      "Inform+酒店+酒店设施-商务中心",
+      "Inform+酒店+酒店设施-国际长途电话",
+      "Inform+酒店+酒店设施-室内游泳池",
+      "Inform+酒店+酒店设施-室外游泳池",
+      "Inform+酒店+酒店设施-宽带上网",
+      "Inform+酒店+酒店设施-所有房间提供wifi",
+      "Inform+酒店+酒店设施-接待外宾",
+      "Inform+酒店+酒店设施-接机服务",
+      "Inform+酒店+酒店设施-接站服务",
+      "Inform+酒店+酒店设施-收费停车位",
+      "Inform+酒店+酒店设施-无烟房",
+      "Inform+酒店+酒店设施-早餐服务",
+      "Inform+酒店+酒店设施-早餐服务免费",
+      "Inform+酒店+酒店设施-暖气",
+      "Inform+酒店+酒店设施-桑拿",
+      "Inform+酒店+酒店设施-棋牌室",
+      "Inform+酒店+酒店设施-残疾人设施",
+      "Inform+酒店+酒店设施-洗衣服务",
+      "Inform+酒店+酒店设施-温泉",
+      "Inform+酒店+酒店设施-看护小孩服务",
+      "Inform+酒店+酒店设施-租车",
+      "Inform+酒店+酒店设施-行李寄存",
+      "Inform+酒店+酒店设施-西式餐厅",
+      "Inform+酒店+酒店设施-部分房间提供wifi",
+      "Inform+酒店+酒店设施-酒吧",
+      "Inform+酒店+酒店设施-酒店各处提供wifi",
+      "Inform+餐馆+人均消费",
+      "Inform+餐馆+名称",
+      "Inform+餐馆+推荐菜",
+      "Inform+餐馆+评分",
+      "Request+出租+车型",
+      "Request+出租+车牌",
+      "Request+地铁+出发地附近地铁站",
+      "Request+地铁+目的地附近地铁站",
+      "Request+景点+名称",
+      "Request+景点+周边景点",
+      "Request+景点+周边酒店",
+      "Request+景点+周边餐馆",
+      "Request+景点+地址",
+      "Request+景点+游玩时间",
+      "Request+景点+电话",
+      "Request+景点+评分",
+      "Request+景点+门票",
+      "Request+酒店+价格",
+      "Request+酒店+名称",
+      "Request+酒店+周边景点",
+      "Request+酒店+周边餐馆",
+      "Request+酒店+地址",
+      "Request+酒店+电话",
+      "Request+酒店+评分",
+      "Request+酒店+酒店类型",
+      "Request+酒店+酒店设施-24小时热水",
+      "Request+酒店+酒店设施-SPA",
+      "Request+酒店+酒店设施-中式餐厅",
+      "Request+酒店+酒店设施-会议室",
+      "Request+酒店+酒店设施-健身房",
+      "Request+酒店+酒店设施-免费国内长途电话",
+      "Request+酒店+酒店设施-免费市内电话",
+      "Request+酒店+酒店设施-公共区域和部分房间提供wifi",
+      "Request+酒店+酒店设施-公共区域提供wifi",
+      "Request+酒店+酒店设施-叫醒服务",
+      "Request+酒店+酒店设施-吹风机",
+      "Request+酒店+酒店设施-商务中心",
+      "Request+酒店+酒店设施-国际长途电话",
+      "Request+酒店+酒店设施-室内游泳池",
+      "Request+酒店+酒店设施-室外游泳池",
+      "Request+酒店+酒店设施-宽带上网",
+      "Request+酒店+酒店设施-所有房间提供wifi",
+      "Request+酒店+酒店设施-接待外宾",
+      "Request+酒店+酒店设施-接机服务",
+      "Request+酒店+酒店设施-接站服务",
+      "Request+酒店+酒店设施-收费停车位",
+      "Request+酒店+酒店设施-无烟房",
+      "Request+酒店+酒店设施-早餐服务",
+      "Request+酒店+酒店设施-早餐服务免费",
+      "Request+酒店+酒店设施-暖气",
+      "Request+酒店+酒店设施-桑拿",
+      "Request+酒店+酒店设施-棋牌室",
+      "Request+酒店+酒店设施-残疾人设施",
+      "Request+酒店+酒店设施-洗衣服务",
+      "Request+酒店+酒店设施-温泉",
+      "Request+酒店+酒店设施-看护小孩服务",
+      "Request+酒店+酒店设施-租车",
+      "Request+酒店+酒店设施-行李寄存",
+      "Request+酒店+酒店设施-西式餐厅",
+      "Request+酒店+酒店设施-部分房间提供wifi",
+      "Request+酒店+酒店设施-酒吧",
+      "Request+酒店+酒店设施-酒店各处提供wifi",
+      "Request+餐馆+人均消费",
+      "Request+餐馆+名称",
+      "Request+餐馆+周边景点",
+      "Request+餐馆+周边酒店",
+      "Request+餐馆+周边餐馆",
+      "Request+餐馆+地址",
+      "Request+餐馆+推荐菜",
+      "Request+餐馆+电话",
+      "Request+餐馆+营业时间",
+      "Request+餐馆+评分",
+      "Select+景点+源领域",
+      "Select+酒店+源领域",
+      "Select+餐馆+源领域"
+    ],
+    "da_label_counts": {
+      "General+thank+none": 7264,
+      "General+greet+none": 5477,
+      "Inform+餐馆+推荐菜": 4454,
+      "Request+餐馆+名称": 4377,
+      "Request+酒店+名称": 4352,
+      "Request+景点+名称": 4338,
+      "Inform+景点+名称": 4213,
+      "Inform+餐馆+评分": 3922,
+      "Inform+餐馆+人均消费": 3858,
+      "Inform+景点+游玩时间": 3817,
+      "Inform+景点+门票": 3770,
+      "Inform+景点+评分": 3758,
+      "Inform+餐馆+名称": 3428,
+      "Inform+酒店+名称": 3129,
+      "Inform+酒店+价格": 2580,
+      "Inform+酒店+评分": 2575,
+      "Inform+酒店+酒店类型": 2559,
+      "Request+景点+电话": 1772,
+      "Request+景点+周边餐馆": 1728,
+      "Request+景点+地址": 1709,
+      "Request+景点+周边酒店": 1703,
+      "Request+景点+周边景点": 1631,
+      "Request+酒店+周边景点": 1613,
+      "Request+酒店+地址": 1563,
+      "Request+酒店+周边餐馆": 1552,
+      "Request+餐馆+地址": 1523,
+      "Request+餐馆+周边酒店": 1508,
+      "Request+餐馆+营业时间": 1503,
+      "Request+酒店+电话": 1498,
+      "Request+餐馆+电话": 1484,
+      "Request+餐馆+周边景点": 1484,
+      "Request+餐馆+周边餐馆": 1477,
+      "Select+餐馆+源领域": 1096,
+      "Select+景点+源领域": 997,
+      "Inform+出租+目的地": 902,
+      "Inform+出租+出发地": 898,
+      "Inform+地铁+目的地": 850,
+      "Inform+地铁+出发地": 849,
+      "Request+出租+车牌": 842,
+      "Request+出租+车型": 840,
+      "Request+酒店+价格": 837,
+      "Request+酒店+酒店类型": 834,
+      "Request+酒店+评分": 821,
+      "Request+地铁+目的地附近地铁站": 814,
+      "Request+地铁+出发地附近地铁站": 813,
+      "Select+酒店+源领域": 646,
+      "Request+景点+评分": 631,
+      "Request+景点+门票": 629,
+      "Request+景点+游玩时间": 609,
+      "Request+餐馆+人均消费": 533,
+      "Request+餐馆+推荐菜": 531,
+      "Request+餐馆+评分": 527,
+      "General+bye+none": 366,
+      "Inform+酒店+酒店设施-无烟房": 313,
+      "Inform+酒店+酒店设施-24小时热水": 306,
+      "Inform+酒店+酒店设施-宽带上网": 268,
+      "Inform+酒店+酒店设施-行李寄存": 266,
+      "Inform+酒店+酒店设施-吹风机": 254,
+      "Inform+酒店+酒店设施-叫醒服务": 251,
+      "Inform+酒店+酒店设施-国际长途电话": 191,
+      "Inform+酒店+酒店设施-中式餐厅": 174,
+      "Inform+酒店+酒店设施-早餐服务": 168,
+      "Inform+酒店+酒店设施-公共区域和部分房间提供wifi": 168,
+      "Inform+酒店+酒店设施-会议室": 160,
+      "Inform+酒店+酒店设施-洗衣服务": 159,
+      "Inform+酒店+酒店设施-接待外宾": 143,
+      "Inform+酒店+酒店设施-商务中心": 125,
+      "Inform+酒店+酒店设施-酒店各处提供wifi": 103,
+      "Inform+酒店+酒店设施-残疾人设施": 94,
+      "Inform+酒店+酒店设施-暖气": 82,
+      "Inform+酒店+酒店设施-健身房": 82,
+      "Inform+酒店+酒店设施-接机服务": 81,
+      "Inform+酒店+酒店设施-西式餐厅": 74,
+      "Inform+酒店+酒店设施-租车": 64,
+      "Inform+酒店+酒店设施-免费市内电话": 59,
+      "Inform+酒店+酒店设施-桑拿": 47,
+      "Inform+酒店+酒店设施-棋牌室": 47,
+      "Inform+酒店+酒店设施-酒吧": 43,
+      "Request+酒店+酒店设施-吹风机": 43,
+      "Request+酒店+酒店设施-24小时热水": 42,
+      "Request+酒店+酒店设施-看护小孩服务": 41,
+      "Request+酒店+酒店设施-中式餐厅": 39,
+      "Inform+酒店+酒店设施-室内游泳池": 39,
+      "Request+酒店+酒店设施-公共区域提供wifi": 39,
+      "Request+酒店+酒店设施-公共区域和部分房间提供wifi": 38,
+      "Inform+酒店+酒店设施-接站服务": 37,
+      "Request+酒店+酒店设施-SPA": 37,
+      "Inform+酒店+酒店设施-SPA": 37,
+      "Request+酒店+酒店设施-桑拿": 37,
+      "Request+酒店+酒店设施-温泉": 36,
+      "Request+酒店+酒店设施-接站服务": 36,
+      "Request+酒店+酒店设施-商务中心": 35,
+      "Inform+酒店+酒店设施-收费停车位": 35,
+      "Request+酒店+酒店设施-会议室": 35,
+      "Request+酒店+酒店设施-酒吧": 35,
+      "Request+酒店+酒店设施-酒店各处提供wifi": 34,
+      "Request+酒店+酒店设施-健身房": 34,
+      "Request+酒店+酒店设施-免费国内长途电话": 34,
+      "Request+酒店+酒店设施-室外游泳池": 34,
+      "Request+酒店+酒店设施-接待外宾": 33,
+      "Request+酒店+酒店设施-收费停车位": 33,
+      "Request+酒店+酒店设施-棋牌室": 33,
+      "Request+酒店+酒店设施-残疾人设施": 32,
+      "Request+酒店+酒店设施-早餐服务": 32,
+      "Request+酒店+酒店设施-接机服务": 32,
+      "Request+酒店+酒店设施-部分房间提供wifi": 31,
+      "Request+酒店+酒店设施-行李寄存": 31,
+      "Request+酒店+酒店设施-租车": 30,
+      "Request+酒店+酒店设施-无烟房": 30,
+      "Inform+酒店+酒店设施-公共区域提供wifi": 30,
+      "Request+酒店+酒店设施-暖气": 30,
+      "Request+酒店+酒店设施-西式餐厅": 30,
+      "Request+酒店+酒店设施-宽带上网": 29,
+      "Request+酒店+酒店设施-所有房间提供wifi": 29,
+      "Request+酒店+酒店设施-叫醒服务": 27,
+      "Request+酒店+酒店设施-早餐服务免费": 27,
+      "Request+酒店+酒店设施-免费市内电话": 27,
+      "Request+酒店+酒店设施-室内游泳池": 26,
+      "Request+酒店+酒店设施-国际长途电话": 25,
+      "Request+酒店+酒店设施-洗衣服务": 23,
+      "Inform+酒店+酒店设施-部分房间提供wifi": 20,
+      "Inform+酒店+酒店设施-早餐服务免费": 16,
+      "Inform+酒店+酒店设施-所有房间提供wifi": 15,
+      "Inform+酒店+酒店设施-看护小孩服务": 5,
+      "Inform+酒店+酒店设施-温泉": 4,
+      "Inform+酒店+酒店设施-免费国内长途电话": 4,
+      "Inform+酒店+酒店设施-室外游泳池": 3
+    },
+    "bio_slot_types": [
+      "出租-出发地",
+      "出租-目的地",
+      "地铁-出发地",
+      "地铁-目的地",
+      "景点-名称",
+      "景点-游玩时间",
+      "景点-评分",
+      "景点-门票",
+      "酒店-价格",
+      "酒店-名称",
+      "酒店-评分",
+      "酒店-酒店类型",
+      "酒店-酒店设施-24小时热水",
+      "酒店-酒店设施-SPA",
+      "酒店-酒店设施-中式餐厅",
+      "酒店-酒店设施-会议室",
+      "酒店-酒店设施-健身房",
+      "酒店-酒店设施-免费国内长途电话",
+      "酒店-酒店设施-免费市内电话",
+      "酒店-酒店设施-公共区域和部分房间提供wifi",
+      "酒店-酒店设施-公共区域提供wifi",
+      "酒店-酒店设施-叫醒服务",
+      "酒店-酒店设施-吹风机",
+      "酒店-酒店设施-商务中心",
+      "酒店-酒店设施-国际长途电话",
+      "酒店-酒店设施-室内游泳池",
+      "酒店-酒店设施-室外游泳池",
+      "酒店-酒店设施-宽带上网",
+      "酒店-酒店设施-所有房间提供wifi",
+      "酒店-酒店设施-接待外宾",
+      "酒店-酒店设施-接机服务",
+      "酒店-酒店设施-接站服务",
+      "酒店-酒店设施-收费停车位",
+      "酒店-酒店设施-无烟房",
+      "酒店-酒店设施-早餐服务",
+      "酒店-酒店设施-早餐服务免费",
+      "酒店-酒店设施-暖气",
+      "酒店-酒店设施-桑拿",
+      "酒店-酒店设施-棋牌室",
+      "酒店-酒店设施-残疾人设施",
+      "酒店-酒店设施-洗衣服务",
+      "酒店-酒店设施-温泉",
+      "酒店-酒店设施-看护小孩服务",
+      "酒店-酒店设施-租车",
+      "酒店-酒店设施-行李寄存",
+      "酒店-酒店设施-西式餐厅",
+      "酒店-酒店设施-部分房间提供wifi",
+      "酒店-酒店设施-酒吧",
+      "酒店-酒店设施-酒店各处提供wifi",
+      "餐馆-人均消费",
+      "餐馆-名称",
+      "餐馆-推荐菜",
+      "餐馆-评分"
+    ],
+    "triples": [
+      {
+        "intent": "General",
+        "domain": "bye",
+        "slot": "none",
+        "count": 366,
+        "value_modes": [
+          "none"
+        ]
+      },
+      {
+        "intent": "General",
+        "domain": "greet",
+        "slot": "none",
+        "count": 5477,
+        "value_modes": [
+          "none"
+        ]
+      },
+      {
+        "intent": "General",
+        "domain": "thank",
+        "slot": "none",
+        "count": 7264,
+        "value_modes": [
+          "none"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "出租",
+        "slot": "出发地",
+        "count": 898,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "出租",
+        "slot": "目的地",
+        "count": 902,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "地铁",
+        "slot": "出发地",
+        "count": 849,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "地铁",
+        "slot": "目的地",
+        "count": 850,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "景点",
+        "slot": "名称",
+        "count": 4213,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "景点",
+        "slot": "游玩时间",
+        "count": 3817,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "景点",
+        "slot": "评分",
+        "count": 3758,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "景点",
+        "slot": "门票",
+        "count": 3770,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "价格",
+        "count": 2580,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "名称",
+        "count": 3129,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "评分",
+        "count": 2575,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店类型",
+        "count": 2559,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-24小时热水",
+        "count": 306,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-SPA",
+        "count": 37,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-中式餐厅",
+        "count": 174,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-会议室",
+        "count": 160,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-健身房",
+        "count": 82,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-免费国内长途电话",
+        "count": 4,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-免费市内电话",
+        "count": 59,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-公共区域和部分房间提供wifi",
+        "count": 168,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-公共区域提供wifi",
+        "count": 30,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-叫醒服务",
+        "count": 251,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-吹风机",
+        "count": 254,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-商务中心",
+        "count": 125,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-国际长途电话",
+        "count": 191,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-室内游泳池",
+        "count": 39,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-室外游泳池",
+        "count": 3,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-宽带上网",
+        "count": 268,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-所有房间提供wifi",
+        "count": 15,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-接待外宾",
+        "count": 143,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-接机服务",
+        "count": 81,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-接站服务",
+        "count": 37,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-收费停车位",
+        "count": 35,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-无烟房",
+        "count": 313,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-早餐服务",
+        "count": 168,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-早餐服务免费",
+        "count": 16,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-暖气",
+        "count": 82,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-桑拿",
+        "count": 47,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-棋牌室",
+        "count": 47,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-残疾人设施",
+        "count": 94,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-洗衣服务",
+        "count": 159,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-温泉",
+        "count": 4,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-看护小孩服务",
+        "count": 5,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-租车",
+        "count": 64,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-行李寄存",
+        "count": 266,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-西式餐厅",
+        "count": 74,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-部分房间提供wifi",
+        "count": 20,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-酒吧",
+        "count": 43,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-酒店各处提供wifi",
+        "count": 103,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "餐馆",
+        "slot": "人均消费",
+        "count": 3858,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "餐馆",
+        "slot": "名称",
+        "count": 3428,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "餐馆",
+        "slot": "推荐菜",
+        "count": 4454,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "餐馆",
+        "slot": "评分",
+        "count": 3922,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "出租",
+        "slot": "车型",
+        "count": 840,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "出租",
+        "slot": "车牌",
+        "count": 842,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "地铁",
+        "slot": "出发地附近地铁站",
+        "count": 813,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "地铁",
+        "slot": "目的地附近地铁站",
+        "count": 814,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "景点",
+        "slot": "名称",
+        "count": 4338,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "景点",
+        "slot": "周边景点",
+        "count": 1631,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "景点",
+        "slot": "周边酒店",
+        "count": 1703,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "景点",
+        "slot": "周边餐馆",
+        "count": 1728,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "景点",
+        "slot": "地址",
+        "count": 1709,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "景点",
+        "slot": "游玩时间",
+        "count": 609,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "景点",
+        "slot": "电话",
+        "count": 1772,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "景点",
+        "slot": "评分",
+        "count": 631,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "景点",
+        "slot": "门票",
+        "count": 629,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "价格",
+        "count": 837,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "名称",
+        "count": 4352,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "周边景点",
+        "count": 1613,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "周边餐馆",
+        "count": 1552,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "地址",
+        "count": 1563,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "电话",
+        "count": 1498,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "评分",
+        "count": 821,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店类型",
+        "count": 834,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-24小时热水",
+        "count": 42,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-SPA",
+        "count": 37,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-中式餐厅",
+        "count": 39,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-会议室",
+        "count": 35,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-健身房",
+        "count": 34,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-免费国内长途电话",
+        "count": 34,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-免费市内电话",
+        "count": 27,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-公共区域和部分房间提供wifi",
+        "count": 38,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-公共区域提供wifi",
+        "count": 39,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-叫醒服务",
+        "count": 27,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-吹风机",
+        "count": 43,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-商务中心",
+        "count": 35,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-国际长途电话",
+        "count": 25,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-室内游泳池",
+        "count": 26,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-室外游泳池",
+        "count": 34,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-宽带上网",
+        "count": 29,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-所有房间提供wifi",
+        "count": 29,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-接待外宾",
+        "count": 33,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-接机服务",
+        "count": 32,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-接站服务",
+        "count": 36,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-收费停车位",
+        "count": 33,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-无烟房",
+        "count": 30,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-早餐服务",
+        "count": 32,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-早餐服务免费",
+        "count": 27,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-暖气",
+        "count": 30,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-桑拿",
+        "count": 37,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-棋牌室",
+        "count": 33,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-残疾人设施",
+        "count": 32,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-洗衣服务",
+        "count": 23,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-温泉",
+        "count": 36,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-看护小孩服务",
+        "count": 41,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-租车",
+        "count": 30,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-行李寄存",
+        "count": 31,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-西式餐厅",
+        "count": 30,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-部分房间提供wifi",
+        "count": 31,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-酒吧",
+        "count": 35,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "酒店",
+        "slot": "酒店设施-酒店各处提供wifi",
+        "count": 34,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "餐馆",
+        "slot": "人均消费",
+        "count": 533,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "餐馆",
+        "slot": "名称",
+        "count": 4377,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "餐馆",
+        "slot": "周边景点",
+        "count": 1484,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "餐馆",
+        "slot": "周边酒店",
+        "count": 1508,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "餐馆",
+        "slot": "周边餐馆",
+        "count": 1477,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "餐馆",
+        "slot": "地址",
+        "count": 1523,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "餐馆",
+        "slot": "推荐菜",
+        "count": 531,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "餐馆",
+        "slot": "电话",
+        "count": 1484,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "餐馆",
+        "slot": "营业时间",
+        "count": 1503,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Request",
+        "domain": "餐馆",
+        "slot": "评分",
+        "count": 527,
+        "value_modes": [
+          "empty"
+        ]
+      },
+      {
+        "intent": "Select",
+        "domain": "景点",
+        "slot": "源领域",
+        "count": 997,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Select",
+        "domain": "酒店",
+        "slot": "源领域",
+        "count": 646,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Select",
+        "domain": "餐馆",
+        "slot": "源领域",
+        "count": 1096,
+        "value_modes": [
+          "concrete"
+        ]
+      }
+    ],
+    "stats": {
+      "n_acts": 112670,
+      "n_da_labels": 127,
+      "n_bio_slot_types": 53
+    }
+  },
+  "sys": {
+    "role": "sys",
+    "domains": [
+      "bye",
+      "greet",
+      "reqmore",
+      "thank",
+      "welcome",
+      "出租",
+      "地铁",
+      "景点",
+      "酒店",
+      "餐馆"
+    ],
+    "domain_counts": {
+      "餐馆": 31185,
+      "景点": 28799,
+      "酒店": 23014,
+      "welcome": 5585,
+      "出租": 1673,
+      "地铁": 1630,
+      "bye": 454,
+      "greet": 315,
+      "reqmore": 66,
+      "thank": 14
+    },
+    "intents": [
+      "General",
+      "Inform",
+      "NoOffer",
+      "Recommend"
+    ],
+    "intent_counts": {
+      "Inform": 75221,
+      "Recommend": 8096,
+      "General": 6434,
+      "NoOffer": 2984
+    },
+    "da_labels": [
+      "General+bye+none",
+      "General+greet+none",
+      "General+reqmore+none",
+      "General+thank+none",
+      "General+welcome+none",
+      "Inform+出租+车型",
+      "Inform+出租+车牌",
+      "Inform+地铁+出发地附近地铁站",
+      "Inform+地铁+目的地附近地铁站",
+      "Inform+景点+名称",
+      "Inform+景点+周边景点",
+      "Inform+景点+周边酒店",
+      "Inform+景点+周边餐馆",
+      "Inform+景点+地址",
+      "Inform+景点+游玩时间",
+      "Inform+景点+电话",
+      "Inform+景点+评分",
+      "Inform+景点+门票",
+      "Inform+酒店+价格",
+      "Inform+酒店+名称",
+      "Inform+酒店+周边景点",
+      "Inform+酒店+周边餐馆",
+      "Inform+酒店+地址",
+      "Inform+酒店+电话",
+      "Inform+酒店+评分",
+      "Inform+酒店+酒店类型",
+      "Inform+酒店+酒店设施-24小时热水",
+      "Inform+酒店+酒店设施-SPA",
+      "Inform+酒店+酒店设施-中式餐厅",
+      "Inform+酒店+酒店设施-会议室",
+      "Inform+酒店+酒店设施-健身房",
+      "Inform+酒店+酒店设施-免费国内长途电话",
+      "Inform+酒店+酒店设施-免费市内电话",
+      "Inform+酒店+酒店设施-公共区域和部分房间提供wifi",
+      "Inform+酒店+酒店设施-公共区域提供wifi",
+      "Inform+酒店+酒店设施-叫醒服务",
+      "Inform+酒店+酒店设施-吹风机",
+      "Inform+酒店+酒店设施-商务中心",
+      "Inform+酒店+酒店设施-国际长途电话",
+      "Inform+酒店+酒店设施-室内游泳池",
+      "Inform+酒店+酒店设施-室外游泳池",
+      "Inform+酒店+酒店设施-宽带上网",
+      "Inform+酒店+酒店设施-所有房间提供wifi",
+      "Inform+酒店+酒店设施-接待外宾",
+      "Inform+酒店+酒店设施-接机服务",
+      "Inform+酒店+酒店设施-接站服务",
+      "Inform+酒店+酒店设施-收费停车位",
+      "Inform+酒店+酒店设施-无烟房",
+      "Inform+酒店+酒店设施-早餐服务",
+      "Inform+酒店+酒店设施-早餐服务免费",
+      "Inform+酒店+酒店设施-暖气",
+      "Inform+酒店+酒店设施-桑拿",
+      "Inform+酒店+酒店设施-棋牌室",
+      "Inform+酒店+酒店设施-残疾人设施",
+      "Inform+酒店+酒店设施-洗衣服务",
+      "Inform+酒店+酒店设施-温泉",
+      "Inform+酒店+酒店设施-看护小孩服务",
+      "Inform+酒店+酒店设施-租车",
+      "Inform+酒店+酒店设施-行李寄存",
+      "Inform+酒店+酒店设施-西式餐厅",
+      "Inform+酒店+酒店设施-部分房间提供wifi",
+      "Inform+酒店+酒店设施-酒吧",
+      "Inform+酒店+酒店设施-酒店各处提供wifi",
+      "Inform+餐馆+人均消费",
+      "Inform+餐馆+名称",
+      "Inform+餐馆+周边景点",
+      "Inform+餐馆+周边酒店",
+      "Inform+餐馆+周边餐馆",
+      "Inform+餐馆+地址",
+      "Inform+餐馆+推荐菜",
+      "Inform+餐馆+电话",
+      "Inform+餐馆+营业时间",
+      "Inform+餐馆+评分",
+      "NoOffer+景点+none",
+      "NoOffer+酒店+none",
+      "NoOffer+餐馆+none",
+      "Recommend+景点+名称",
+      "Recommend+酒店+名称",
+      "Recommend+餐馆+名称"
+    ],
+    "da_label_counts": {
+      "Inform+餐馆+名称": 5609,
+      "General+welcome+none": 5585,
+      "Inform+景点+名称": 5267,
+      "Inform+酒店+名称": 4720,
+      "Inform+景点+周边景点": 4546,
+      "Inform+景点+周边餐馆": 4007,
+      "Inform+餐馆+周边景点": 3790,
+      "Inform+景点+周边酒店": 3774,
+      "Inform+餐馆+周边酒店": 3675,
+      "Inform+餐馆+周边餐馆": 3495,
+      "Recommend+景点+名称": 3362,
+      "Inform+酒店+周边景点": 3144,
+      "Inform+酒店+周边餐馆": 3114,
+      "Inform+餐馆+推荐菜": 2808,
+      "Recommend+酒店+名称": 2659,
+      "Recommend+餐馆+名称": 2075,
+      "Inform+餐馆+人均消费": 1997,
+      "Inform+景点+电话": 1773,
+      "Inform+景点+地址": 1708,
+      "NoOffer+餐馆+none": 1634,
+      "Inform+餐馆+评分": 1577,
+      "Inform+酒店+地址": 1570,
+      "Inform+餐馆+地址": 1550,
+      "Inform+酒店+电话": 1515,
+      "Inform+餐馆+营业时间": 1500,
+      "Inform+餐馆+电话": 1475,
+      "Inform+酒店+价格": 1401,
+      "Inform+景点+门票": 1399,
+      "Inform+酒店+评分": 1278,
+      "Inform+酒店+酒店类型": 1245,
+      "Inform+景点+评分": 1127,
+      "Inform+景点+游玩时间": 1114,
+      "Inform+出租+车型": 837,
+      "Inform+出租+车牌": 836,
+      "Inform+地铁+目的地附近地铁站": 817,
+      "Inform+地铁+出发地附近地铁站": 813,
+      "NoOffer+景点+none": 722,
+      "NoOffer+酒店+none": 628,
+      "General+bye+none": 454,
+      "General+greet+none": 315,
+      "Inform+酒店+酒店设施-吹风机": 70,
+      "Inform+酒店+酒店设施-24小时热水": 69,
+      "General+reqmore+none": 66,
+      "Inform+酒店+酒店设施-公共区域和部分房间提供wifi": 64,
+      "Inform+酒店+酒店设施-酒吧": 64,
+      "Inform+酒店+酒店设施-酒店各处提供wifi": 61,
+      "Inform+酒店+酒店设施-会议室": 56,
+      "Inform+酒店+酒店设施-中式餐厅": 54,
+      "Inform+酒店+酒店设施-叫醒服务": 51,
+      "Inform+酒店+酒店设施-宽带上网": 51,
+      "Inform+酒店+酒店设施-温泉": 51,
+      "Inform+酒店+酒店设施-无烟房": 50,
+      "Inform+酒店+酒店设施-健身房": 50,
+      "Inform+酒店+酒店设施-行李寄存": 50,
+      "Inform+酒店+酒店设施-早餐服务": 49,
+      "Inform+酒店+酒店设施-接待外宾": 49,
+      "Inform+酒店+酒店设施-租车": 48,
+      "Inform+酒店+酒店设施-商务中心": 47,
+      "Inform+酒店+酒店设施-SPA": 46,
+      "Inform+酒店+酒店设施-桑拿": 46,
+      "Inform+酒店+酒店设施-国际长途电话": 46,
+      "Inform+酒店+酒店设施-暖气": 45,
+      "Inform+酒店+酒店设施-公共区域提供wifi": 45,
+      "Inform+酒店+酒店设施-接站服务": 44,
+      "Inform+酒店+酒店设施-接机服务": 44,
+      "Inform+酒店+酒店设施-棋牌室": 43,
+      "Inform+酒店+酒店设施-洗衣服务": 42,
+      "Inform+酒店+酒店设施-看护小孩服务": 41,
+      "Inform+酒店+酒店设施-残疾人设施": 41,
+      "Inform+酒店+酒店设施-收费停车位": 41,
+      "Inform+酒店+酒店设施-西式餐厅": 41,
+      "Inform+酒店+酒店设施-免费市内电话": 39,
+      "Inform+酒店+酒店设施-室内游泳池": 37,
+      "Inform+酒店+酒店设施-免费国内长途电话": 36,
+      "Inform+酒店+酒店设施-部分房间提供wifi": 35,
+      "Inform+酒店+酒店设施-室外游泳池": 35,
+      "Inform+酒店+酒店设施-所有房间提供wifi": 31,
+      "Inform+酒店+酒店设施-早餐服务免费": 28,
+      "General+thank+none": 14
+    },
+    "bio_slot_types": [
+      "出租-车型",
+      "出租-车牌",
+      "地铁-出发地附近地铁站",
+      "地铁-目的地附近地铁站",
+      "景点-名称",
+      "景点-周边景点",
+      "景点-周边酒店",
+      "景点-周边餐馆",
+      "景点-地址",
+      "景点-游玩时间",
+      "景点-电话",
+      "景点-评分",
+      "景点-门票",
+      "酒店-价格",
+      "酒店-名称",
+      "酒店-周边景点",
+      "酒店-周边餐馆",
+      "酒店-地址",
+      "酒店-电话",
+      "酒店-评分",
+      "酒店-酒店类型",
+      "酒店-酒店设施-24小时热水",
+      "酒店-酒店设施-SPA",
+      "酒店-酒店设施-中式餐厅",
+      "酒店-酒店设施-会议室",
+      "酒店-酒店设施-健身房",
+      "酒店-酒店设施-免费国内长途电话",
+      "酒店-酒店设施-免费市内电话",
+      "酒店-酒店设施-公共区域和部分房间提供wifi",
+      "酒店-酒店设施-公共区域提供wifi",
+      "酒店-酒店设施-叫醒服务",
+      "酒店-酒店设施-吹风机",
+      "酒店-酒店设施-商务中心",
+      "酒店-酒店设施-国际长途电话",
+      "酒店-酒店设施-室内游泳池",
+      "酒店-酒店设施-室外游泳池",
+      "酒店-酒店设施-宽带上网",
+      "酒店-酒店设施-所有房间提供wifi",
+      "酒店-酒店设施-接待外宾",
+      "酒店-酒店设施-接机服务",
+      "酒店-酒店设施-接站服务",
+      "酒店-酒店设施-收费停车位",
+      "酒店-酒店设施-无烟房",
+      "酒店-酒店设施-早餐服务",
+      "酒店-酒店设施-早餐服务免费",
+      "酒店-酒店设施-暖气",
+      "酒店-酒店设施-桑拿",
+      "酒店-酒店设施-棋牌室",
+      "酒店-酒店设施-残疾人设施",
+      "酒店-酒店设施-洗衣服务",
+      "酒店-酒店设施-温泉",
+      "酒店-酒店设施-看护小孩服务",
+      "酒店-酒店设施-租车",
+      "酒店-酒店设施-行李寄存",
+      "酒店-酒店设施-西式餐厅",
+      "酒店-酒店设施-部分房间提供wifi",
+      "酒店-酒店设施-酒吧",
+      "酒店-酒店设施-酒店各处提供wifi",
+      "餐馆-人均消费",
+      "餐馆-名称",
+      "餐馆-周边景点",
+      "餐馆-周边酒店",
+      "餐馆-周边餐馆",
+      "餐馆-地址",
+      "餐馆-推荐菜",
+      "餐馆-电话",
+      "餐馆-营业时间",
+      "餐馆-评分"
+    ],
+    "triples": [
+      {
+        "intent": "General",
+        "domain": "bye",
+        "slot": "none",
+        "count": 454,
+        "value_modes": [
+          "none"
+        ]
+      },
+      {
+        "intent": "General",
+        "domain": "greet",
+        "slot": "none",
+        "count": 315,
+        "value_modes": [
+          "none"
+        ]
+      },
+      {
+        "intent": "General",
+        "domain": "reqmore",
+        "slot": "none",
+        "count": 66,
+        "value_modes": [
+          "none"
+        ]
+      },
+      {
+        "intent": "General",
+        "domain": "thank",
+        "slot": "none",
+        "count": 14,
+        "value_modes": [
+          "none"
+        ]
+      },
+      {
+        "intent": "General",
+        "domain": "welcome",
+        "slot": "none",
+        "count": 5585,
+        "value_modes": [
+          "none"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "出租",
+        "slot": "车型",
+        "count": 837,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "出租",
+        "slot": "车牌",
+        "count": 836,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "地铁",
+        "slot": "出发地附近地铁站",
+        "count": 813,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "地铁",
+        "slot": "目的地附近地铁站",
+        "count": 817,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "景点",
+        "slot": "名称",
+        "count": 5267,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "景点",
+        "slot": "周边景点",
+        "count": 4546,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "景点",
+        "slot": "周边酒店",
+        "count": 3774,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "景点",
+        "slot": "周边餐馆",
+        "count": 4007,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "景点",
+        "slot": "地址",
+        "count": 1708,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "景点",
+        "slot": "游玩时间",
+        "count": 1114,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "景点",
+        "slot": "电话",
+        "count": 1773,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "景点",
+        "slot": "评分",
+        "count": 1127,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "景点",
+        "slot": "门票",
+        "count": 1399,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "价格",
+        "count": 1401,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "名称",
+        "count": 4720,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "周边景点",
+        "count": 3144,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "周边餐馆",
+        "count": 3114,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "地址",
+        "count": 1570,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "电话",
+        "count": 1515,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "评分",
+        "count": 1278,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店类型",
+        "count": 1245,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-24小时热水",
+        "count": 69,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-SPA",
+        "count": 46,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-中式餐厅",
+        "count": 54,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-会议室",
+        "count": 56,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-健身房",
+        "count": 50,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-免费国内长途电话",
+        "count": 36,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-免费市内电话",
+        "count": 39,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-公共区域和部分房间提供wifi",
+        "count": 64,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-公共区域提供wifi",
+        "count": 45,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-叫醒服务",
+        "count": 51,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-吹风机",
+        "count": 70,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-商务中心",
+        "count": 47,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-国际长途电话",
+        "count": 46,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-室内游泳池",
+        "count": 37,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-室外游泳池",
+        "count": 35,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-宽带上网",
+        "count": 51,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-所有房间提供wifi",
+        "count": 31,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-接待外宾",
+        "count": 49,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-接机服务",
+        "count": 44,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-接站服务",
+        "count": 44,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-收费停车位",
+        "count": 41,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-无烟房",
+        "count": 50,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-早餐服务",
+        "count": 49,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-早餐服务免费",
+        "count": 28,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-暖气",
+        "count": 45,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-桑拿",
+        "count": 46,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-棋牌室",
+        "count": 43,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-残疾人设施",
+        "count": 41,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-洗衣服务",
+        "count": 42,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-温泉",
+        "count": 51,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-看护小孩服务",
+        "count": 41,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-租车",
+        "count": 48,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-行李寄存",
+        "count": 50,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-西式餐厅",
+        "count": 41,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-部分房间提供wifi",
+        "count": 35,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-酒吧",
+        "count": 64,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "酒店",
+        "slot": "酒店设施-酒店各处提供wifi",
+        "count": 61,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "餐馆",
+        "slot": "人均消费",
+        "count": 1997,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "餐馆",
+        "slot": "名称",
+        "count": 5609,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "餐馆",
+        "slot": "周边景点",
+        "count": 3790,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "餐馆",
+        "slot": "周边酒店",
+        "count": 3675,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "餐馆",
+        "slot": "周边餐馆",
+        "count": 3495,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "餐馆",
+        "slot": "地址",
+        "count": 1550,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "餐馆",
+        "slot": "推荐菜",
+        "count": 2808,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "餐馆",
+        "slot": "电话",
+        "count": 1475,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "餐馆",
+        "slot": "营业时间",
+        "count": 1500,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Inform",
+        "domain": "餐馆",
+        "slot": "评分",
+        "count": 1577,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "NoOffer",
+        "domain": "景点",
+        "slot": "none",
+        "count": 722,
+        "value_modes": [
+          "none"
+        ]
+      },
+      {
+        "intent": "NoOffer",
+        "domain": "酒店",
+        "slot": "none",
+        "count": 628,
+        "value_modes": [
+          "none"
+        ]
+      },
+      {
+        "intent": "NoOffer",
+        "domain": "餐馆",
+        "slot": "none",
+        "count": 1634,
+        "value_modes": [
+          "none"
+        ]
+      },
+      {
+        "intent": "Recommend",
+        "domain": "景点",
+        "slot": "名称",
+        "count": 3362,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Recommend",
+        "domain": "酒店",
+        "slot": "名称",
+        "count": 2659,
+        "value_modes": [
+          "concrete"
+        ]
+      },
+      {
+        "intent": "Recommend",
+        "domain": "餐馆",
+        "slot": "名称",
+        "count": 2075,
+        "value_modes": [
+          "concrete"
+        ]
+      }
+    ],
+    "stats": {
+      "n_acts": 92735,
+      "n_da_labels": 79,
+      "n_bio_slot_types": 68
+    }
+  }
+}

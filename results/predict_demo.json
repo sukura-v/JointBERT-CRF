@@ -1,0 +1,138 @@
+[
+  {
+    "text": "您好，我老妈想吃干炸素丸子，请帮我找一家评分是4.5分以上的有这道菜的餐馆。提供给我电话和周边酒店信息，谢了。",
+    "threshold": 0.45,
+    "intents": [
+      {
+        "label": "General+greet+none",
+        "prob": 0.9994
+      },
+      {
+        "label": "General+thank+none",
+        "prob": 0.9985
+      },
+      {
+        "label": "Request+餐馆+电话",
+        "prob": 0.9353
+      },
+      {
+        "label": "Request+餐馆+周边酒店",
+        "prob": 0.9173
+      },
+      {
+        "label": "Request+餐馆+名称",
+        "prob": 0.8256
+      },
+      {
+        "label": "Inform+餐馆+评分",
+        "prob": 0.8105
+      },
+      {
+        "label": "Inform+餐馆+推荐菜",
+        "prob": 0.637
+      },
+      {
+        "label": "Request+酒店+电话",
+        "prob": 0.4627
+      }
+    ],
+    "slots": [
+      {
+        "slot_type": "餐馆-推荐菜",
+        "start": 8,
+        "end": 13,
+        "value": "干炸素丸子"
+      },
+      {
+        "slot_type": "餐馆-评分",
+        "start": 23,
+        "end": 29,
+        "value": "4.5分以上"
+      }
+    ]
+  },
+  {
+    "text": "我想找一家人均消费100元以内的中餐馆，最好有推荐菜的",
+    "threshold": 0.45,
+    "intents": [
+      {
+        "label": "Inform+餐馆+人均消费",
+        "prob": 0.9998
+      },
+      {
+        "label": "Request+餐馆+名称",
+        "prob": 0.939
+      }
+    ],
+    "slots": [
+      {
+        "slot_type": "餐馆-人均消费",
+        "start": 9,
+        "end": 15,
+        "value": "100元以内"
+      }
+    ]
+  },
+  {
+    "text": "帮我订一个价格在300到500元之间、带室内游泳池的酒店，谢谢",
+    "threshold": 0.45,
+    "intents": [
+      {
+        "label": "General+thank+none",
+        "prob": 0.9442
+      },
+      {
+        "label": "Inform+酒店+酒店设施-室内游泳池",
+        "prob": 0.9408
+      },
+      {
+        "label": "Request+酒店+名称",
+        "prob": 0.9372
+      }
+    ],
+    "slots": [
+      {
+        "slot_type": "酒店-酒店设施-室内游泳池",
+        "start": 20,
+        "end": 25,
+        "value": "室内游泳池"
+      }
+    ]
+  },
+  {
+    "text": "请问从北京大学到南站的地铁怎么去？",
+    "threshold": 0.45,
+    "intents": [
+      {
+        "label": "Inform+地铁+出发地",
+        "prob": 0.9906
+      },
+      {
+        "label": "Inform+地铁+目的地",
+        "prob": 0.9841
+      },
+      {
+        "label": "Request+地铁+出发地附近地铁站",
+        "prob": 0.9442
+      },
+      {
+        "label": "Request+地铁+目的地附近地铁站",
+        "prob": 0.9433
+      }
+    ],
+    "slots": [
+      {
+        "slot_type": "地铁-出发地",
+        "start": 3,
+        "end": 7,
+        "value": "北京大学"
+      },
+      {
+        "slot_type": "地铁-目的地",
+        "start": 8,
+        "end": 10,
+        "value": "南站"
+      }
+    ]
+  }
+]

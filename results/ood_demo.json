@@ -1,0 +1,213 @@
+[
+  {
+    "text": "麻烦帮我找一个门票在100元以下，适合玩半天的公园，另外我想知道周边有什么好吃的",
+    "threshold": 0.45,
+    "intents": [
+      {
+        "label": "Inform+景点+门票",
+        "prob": 0.9826
+      },
+      {
+        "label": "Request+景点+周边餐馆",
+        "prob": 0.9315
+      },
+      {
+        "label": "Request+景点+名称",
+        "prob": 0.6783
+      }
+    ],
+    "slots": [
+      {
+        "slot_type": "景点-门票",
+        "start": 10,
+        "end": 16,
+        "value": "100元以下"
+      }
+    ]
+  },
+  {
+    "text": "我老妈牙不好，推荐一家有包间、推荐菜清淡点的餐馆吧，人均别超过八十",
+    "threshold": 0.45,
+    "intents": [
+      {
+        "label": "Inform+餐馆+推荐菜",
+        "prob": 0.9986
+      },
+      {
+        "label": "Inform+餐馆+人均消费",
+        "prob": 0.9707
+      },
+      {
+        "label": "Request+餐馆+名称",
+        "prob": 0.8559
+      }
+    ],
+    "slots": [
+      {
+        "slot_type": "餐馆-推荐菜",
+        "start": 12,
+        "end": 14,
+        "value": "包间"
+      }
+    ]
+  },
+  {
+    "text": "有没有离地铁站近、房间里有SPA和室内游泳池的五星级宾馆？预算600块钱",
+    "threshold": 0.45,
+    "intents": [
+      {
+        "label": "Inform+酒店+酒店设施-室内游泳池",
+        "prob": 0.8449
+      },
+      {
+        "label": "Request+酒店+名称",
+        "prob": 0.6505
+      },
+      {
+        "label": "Inform+酒店+酒店设施-SPA",
+        "prob": 0.5344
+      }
+    ],
+    "slots": [
+      {
+        "slot_type": "酒店-酒店设施-SPA",
+        "start": 13,
+        "end": 16,
+        "value": "SPA"
+      },
+      {
+        "slot_type": "酒店-酒店设施-室内游泳池",
+        "start": 17,
+        "end": 22,
+        "value": "室内游泳池"
+      }
+    ]
+  },
+  {
+    "text": "今晚想去天安门看升旗，附近有便宜点的酒店吗？走路十分钟能到的那种",
+    "threshold": 0.45,
+    "intents": [
+      {
+        "label": "Inform+景点+名称",
+        "prob": 0.9794
+      },
+      {
+        "label": "Request+景点+周边酒店",
+        "prob": 0.5042
+      }
+    ],
+    "slots": [
+      {
+        "slot_type": "景点-名称",
+        "start": 4,
+        "end": 7,
+        "value": "天安门"
+      }
+    ]
+  },
+  {
+    "text": "从北京南站到颐和园坐地铁几号线？大概需要多长时间？",
+    "threshold": 0.45,
+    "intents": [
+      {
+        "label": "Inform+地铁+出发地",
+        "prob": 0.9897
+      },
+      {
+        "label": "Inform+地铁+目的地",
+        "prob": 0.9836
+      },
+      {
+        "label": "Request+地铁+目的地附近地铁站",
+        "prob": 0.9489
+      },
+      {
+        "label": "Request+地铁+出发地附近地铁站",
+        "prob": 0.9274
+      }
+    ],
+    "slots": [
+      {
+        "slot_type": "地铁-出发地",
+        "start": 1,
+        "end": 5,
+        "value": "北京南站"
+      },
+      {
+        "slot_type": "地铁-目的地",
+        "start": 6,
+        "end": 9,
+        "value": "颐和园"
+      }
+    ]
+  },
+  {
+    "text": "我打车去机场，预算不限，只要车型宽敞干净就行，出发地点在望京SOHO",
+    "threshold": 0.45,
+    "intents": [
+      {
+        "label": "Inform+出租+出发地",
+        "prob": 0.9553
+      },
+      {
+        "label": "Inform+出租+目的地",
+        "prob": 0.9399
+      },
+      {
+        "label": "Request+出租+车型",
+        "prob": 0.9185
+      },
+      {
+        "label": "Request+出租+车牌",
+        "prob": 0.6298
+      }
+    ],
+    "slots": [
+      {
+        "slot_type": "出租-出发地",
+        "start": 28,
+        "end": 29,
+        "value": "望"
+      }
+    ]
+  },
+  {
+    "text": "不要辣不要吃鱼，给我推荐个适合三个人吃饭的地方，最好带免费停车位",
+    "threshold": 0.45,
+    "intents": [
+      {
+        "label": "Inform+景点+门票",
+        "prob": 0.6325
+      }
+    ],
+    "slots": [
+      {
+        "slot_type": "景点-门票",
+        "start": 27,
+        "end": 28,
+        "value": "免"
+      },
+      {
+        "slot_type": "酒店-酒店设施-收费停车位",
+        "start": 28,
+        "end": 32,
+        "value": "费停车位"
+      }
+    ]
+  },
+  {
+    "text": "刚才说的那家酒店还有空房间吗？能不能把电话号码和详细地址发我一下",
+    "threshold": 0.45,
+    "intents": [
+      {
+        "label": "Request+酒店+电话",
+        "prob": 0.9912
+      },
+      {
+        "label": "Request+酒店+地址",
+        "prob": 0.9149
+      }
+    ],
+    "slots": []
+  }
+]

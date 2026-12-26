@@ -1,0 +1,85 @@
+[环境] device=cuda bf16=True model=E:\JointBERT-CRF\models\bert-base-chinese
+[标签] DA 标签 127 个，BIO 标签 107 个
+[数据] train=42346 val=4229 编码耗时 10.9s
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:   4%|▍         | 8/199 [00:00<00:02, 79.20it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 1584.77it/s]
+[transformers] [1mBertModel LOAD REPORT[0m from: E:\JointBERT-CRF\models\bert-base-chinese
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[Epoch 1/4] step 50/662 loss=3.7023 (da=0.5924, slot=3.1099) lr=5.80e-06 it/s=4.93 ETA=124s
+[Epoch 1/4] step 100/662 loss=2.1809 (da=0.3616, slot=1.8192) lr=1.15e-05 it/s=5.53 ETA=102s
+[Epoch 1/4] step 150/662 loss=1.5306 (da=0.2631, slot=1.2675) lr=1.72e-05 it/s=5.82 ETA=88s
+[Epoch 1/4] step 200/662 loss=1.1811 (da=0.2098, slot=0.9712) lr=2.28e-05 it/s=6.01 ETA=77s
+[Epoch 1/4] step 250/662 loss=0.9633 (da=0.1755, slot=0.7878) lr=2.85e-05 it/s=6.16 ETA=67s
+[Epoch 1/4] step 300/662 loss=0.8165 (da=0.1515, slot=0.6650) lr=2.95e-05 it/s=6.20 ETA=58s
+[Epoch 1/4] step 350/662 loss=0.7108 (da=0.1336, slot=0.5772) lr=2.89e-05 it/s=6.23 ETA=50s
+[Epoch 1/4] step 400/662 loss=0.6287 (da=0.1197, slot=0.5090) lr=2.83e-05 it/s=4.67 ETA=56s
+[Epoch 1/4] step 450/662 loss=0.5649 (da=0.1086, slot=0.4563) lr=2.77e-05 it/s=3.29 ETA=65s
+[Epoch 1/4] step 500/662 loss=0.5135 (da=0.0994, slot=0.4141) lr=2.70e-05 it/s=2.68 ETA=60s
+[Epoch 1/4] step 550/662 loss=0.4707 (da=0.0918, slot=0.3790) lr=2.64e-05 it/s=2.30 ETA=49s
+[Epoch 1/4] step 600/662 loss=0.4348 (da=0.0852, slot=0.3496) lr=2.58e-05 it/s=1.75 ETA=35s
+[Epoch 1/4] step 650/662 loss=0.4048 (da=0.0797, slot=0.3251) lr=2.51e-05 it/s=1.86 ETA=6s
+[Epoch 1/4] step 662/662 loss=0.3983 (da=0.0785, slot=0.3198) lr=2.50e-05 it/s=1.88 ETA=0s
+[验证] Epoch 1: DA micro-F1=0.9025 macro-F1=0.3847 Slot entity-F1=0.9598 joint=0.9311 耗时=355s
+[保存] 新的最佳模型 -> checkpoints_softmax\best_model.pt (joint=0.9311)
+[Epoch 2/4] step 50/662 loss=0.0323 (da=0.0117, slot=0.0206) lr=2.44e-05 it/s=6.72 ETA=91s
+[Epoch 2/4] step 100/662 loss=0.0337 (da=0.0113, slot=0.0224) lr=2.37e-05 it/s=6.75 ETA=83s
+[Epoch 2/4] step 150/662 loss=0.0344 (da=0.0110, slot=0.0234) lr=2.31e-05 it/s=6.74 ETA=76s
+[Epoch 2/4] step 200/662 loss=0.0334 (da=0.0107, slot=0.0227) lr=2.25e-05 it/s=6.76 ETA=68s
+[Epoch 2/4] step 250/662 loss=0.0334 (da=0.0104, slot=0.0229) lr=2.18e-05 it/s=6.76 ETA=61s
+[Epoch 2/4] step 300/662 loss=0.0330 (da=0.0102, slot=0.0229) lr=2.12e-05 it/s=6.41 ETA=56s
+[Epoch 2/4] step 350/662 loss=0.0322 (da=0.0099, slot=0.0223) lr=2.06e-05 it/s=6.20 ETA=50s
+[Epoch 2/4] step 400/662 loss=0.0322 (da=0.0097, slot=0.0225) lr=2.00e-05 it/s=6.25 ETA=42s
+[Epoch 2/4] step 450/662 loss=0.0320 (da=0.0096, slot=0.0224) lr=1.93e-05 it/s=6.29 ETA=34s
+[Epoch 2/4] step 500/662 loss=0.0314 (da=0.0094, slot=0.0221) lr=1.87e-05 it/s=6.32 ETA=26s
+[Epoch 2/4] step 550/662 loss=0.0309 (da=0.0092, slot=0.0218) lr=1.81e-05 it/s=6.36 ETA=18s
+[Epoch 2/4] step 600/662 loss=0.0306 (da=0.0090, slot=0.0215) lr=1.74e-05 it/s=6.38 ETA=10s
+[Epoch 2/4] step 650/662 loss=0.0302 (da=0.0089, slot=0.0213) lr=1.68e-05 it/s=6.41 ETA=2s
+[Epoch 2/4] step 662/662 loss=0.0299 (da=0.0088, slot=0.0211) lr=1.67e-05 it/s=6.42 ETA=0s
+[验证] Epoch 2: DA micro-F1=0.9459 macro-F1=0.5167 Slot entity-F1=0.9751 joint=0.9605 耗时=107s
+[保存] 新的最佳模型 -> checkpoints_softmax\best_model.pt (joint=0.9605)
+[Epoch 3/4] step 50/662 loss=0.0217 (da=0.0066, slot=0.0151) lr=1.60e-05 it/s=6.67 ETA=92s
+[Epoch 3/4] step 100/662 loss=0.0224 (da=0.0067, slot=0.0157) lr=1.54e-05 it/s=6.72 ETA=84s
+[Epoch 3/4] step 150/662 loss=0.0222 (da=0.0067, slot=0.0155) lr=1.48e-05 it/s=6.24 ETA=82s
+[Epoch 3/4] step 200/662 loss=0.0222 (da=0.0066, slot=0.0155) lr=1.41e-05 it/s=6.36 ETA=73s
+[Epoch 3/4] step 250/662 loss=0.0214 (da=0.0066, slot=0.0148) lr=1.35e-05 it/s=6.40 ETA=64s
+[Epoch 3/4] step 300/662 loss=0.0218 (da=0.0066, slot=0.0152) lr=1.29e-05 it/s=6.45 ETA=56s
+[Epoch 3/4] step 350/662 loss=0.0216 (da=0.0065, slot=0.0151) lr=1.23e-05 it/s=6.51 ETA=48s
+[Epoch 3/4] step 400/662 loss=0.0216 (da=0.0065, slot=0.0151) lr=1.16e-05 it/s=6.50 ETA=40s
+[Epoch 3/4] step 450/662 loss=0.0213 (da=0.0064, slot=0.0149) lr=1.10e-05 it/s=6.51 ETA=33s
+[Epoch 3/4] step 500/662 loss=0.0212 (da=0.0064, slot=0.0148) lr=1.04e-05 it/s=6.50 ETA=25s
+[Epoch 3/4] step 550/662 loss=0.0213 (da=0.0064, slot=0.0150) lr=9.74e-06 it/s=6.52 ETA=17s
+[Epoch 3/4] step 600/662 loss=0.0212 (da=0.0063, slot=0.0149) lr=9.11e-06 it/s=6.54 ETA=9s
+[Epoch 3/4] step 650/662 loss=0.0210 (da=0.0063, slot=0.0147) lr=8.48e-06 it/s=6.56 ETA=2s
+[Epoch 3/4] step 662/662 loss=0.0212 (da=0.0063, slot=0.0150) lr=8.33e-06 it/s=6.57 ETA=0s
+[验证] Epoch 3: DA micro-F1=0.9499 macro-F1=0.6299 Slot entity-F1=0.9796 joint=0.9648 耗时=105s
+[保存] 新的最佳模型 -> checkpoints_softmax\best_model.pt (joint=0.9648)
+[Epoch 4/4] step 50/662 loss=0.0193 (da=0.0060, slot=0.0133) lr=7.70e-06 it/s=6.69 ETA=91s
+[Epoch 4/4] step 100/662 loss=0.0165 (da=0.0057, slot=0.0108) lr=7.07e-06 it/s=6.51 ETA=86s
+[Epoch 4/4] step 150/662 loss=0.0159 (da=0.0056, slot=0.0103) lr=6.44e-06 it/s=6.51 ETA=79s
+[Epoch 4/4] step 200/662 loss=0.0157 (da=0.0056, slot=0.0102) lr=5.81e-06 it/s=6.52 ETA=71s
+[Epoch 4/4] step 250/662 loss=0.0160 (da=0.0056, slot=0.0105) lr=5.18e-06 it/s=6.52 ETA=63s
+[Epoch 4/4] step 300/662 loss=0.0162 (da=0.0055, slot=0.0106) lr=4.56e-06 it/s=6.56 ETA=55s
+[Epoch 4/4] step 350/662 loss=0.0161 (da=0.0055, slot=0.0106) lr=3.93e-06 it/s=6.58 ETA=47s
+[Epoch 4/4] step 400/662 loss=0.0160 (da=0.0054, slot=0.0105) lr=3.30e-06 it/s=6.57 ETA=40s
+[Epoch 4/4] step 450/662 loss=0.0162 (da=0.0055, slot=0.0107) lr=2.67e-06 it/s=6.57 ETA=32s
+[Epoch 4/4] step 500/662 loss=0.0163 (da=0.0055, slot=0.0108) lr=2.04e-06 it/s=6.57 ETA=25s
+[Epoch 4/4] step 550/662 loss=0.0161 (da=0.0054, slot=0.0107) lr=1.41e-06 it/s=6.58 ETA=17s
+[Epoch 4/4] step 600/662 loss=0.0161 (da=0.0054, slot=0.0107) lr=7.80e-07 it/s=6.57 ETA=9s
+[Epoch 4/4] step 650/662 loss=0.0162 (da=0.0054, slot=0.0108) lr=1.51e-07 it/s=6.58 ETA=2s
+[Epoch 4/4] step 662/662 loss=0.0161 (da=0.0054, slot=0.0107) lr=0.00e+00 it/s=6.58 ETA=0s
+[验证] Epoch 4: DA micro-F1=0.9526 macro-F1=0.6410 Slot entity-F1=0.9811 joint=0.9669 耗时=105s
+[保存] 新的最佳模型 -> checkpoints_softmax\best_model.pt (joint=0.9669)
+[阈值调优] 验证集最佳意图阈值 0.50，对应 DA micro-F1=0.9526
+[完成] 最佳 Epoch=4 阈值=0.50 Val DA micro-F1=0.9526 Slot F1=0.9811 总耗时 11.4 分钟
+[test] 样本=4238 阈值=0.50 | DA micro-P/R/F1=0.9561/0.9472/0.9516 macro-F1=0.6303 DA-EM=0.8528 | Slot P/R/F1=0.9729/0.9844/0.9786 Slot-EM=0.9719 Joint-EM=0.8447
+[报告] 已生成 results_softmax\metrics_report.md

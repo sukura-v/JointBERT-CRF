@@ -1,0 +1,82 @@
+{
+  "train": {
+    "n_usr_turns": 42346,
+    "da_labels_used": 127,
+    "max_char_len": 97,
+    "p99_char_len": 64,
+    "mean_char_len": 26.58,
+    "matched_spans": 39482,
+    "unmatched_values": 1438,
+    "conflicts": 368,
+    "locate_rate": 0.9649,
+    "samples_with_slot": 23542,
+    "avg_da_per_turn": 2.206,
+    "rule_counts": {
+      "exact": 37003,
+      "facility": 2170,
+      "variant": 159,
+      "norm": 150
+    }
+  },
+  "val": {
+    "n_usr_turns": 4229,
+    "da_labels_used": 119,
+    "max_char_len": 82,
+    "p99_char_len": 66,
+    "mean_char_len": 26.68,
+    "matched_spans": 3918,
+    "unmatched_values": 141,
+    "conflicts": 31,
+    "locate_rate": 0.9653,
+    "samples_with_slot": 2286,
+    "avg_da_per_turn": 2.201,
+    "rule_counts": {
+      "exact": 3685,
+      "facility": 198,
+      "norm": 22,
+      "variant": 13
+    }
+  },
+  "test": {
+    "n_usr_turns": 4238,
+    "da_labels_used": 125,
+    "max_char_len": 88,
+    "p99_char_len": 65,
+    "mean_char_len": 26.53,
+    "matched_spans": 3975,
+    "unmatched_values": 128,
+    "conflicts": 48,
+    "locate_rate": 0.9688,
+    "samples_with_slot": 2343,
+    "avg_da_per_turn": 2.206,
+    "rule_counts": {
+      "exact": 3736,
+      "facility": 210,
+      "variant": 12,
+      "norm": 17
+    }
+  },
+  "ontology": {
+    "usr_da_labels": 127,
+    "usr_bio_slot_types": 53,
+    "usr_bio_tags": 107,
+    "usr_domains": [
+      "bye",
+      "greet",
+      "thank",
+      "出租",
+      "地铁",
+      "景点",
+      "酒店",
+      "餐馆"
+    ],
+    "usr_intents": [
+      "General",
+      "Inform",
+      "Request",
+      "Select"
+    ],
+    "sys_da_labels": 79,
+    "sys_bio_slot_types": 68
+  }
+}

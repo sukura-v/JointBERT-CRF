@@ -1,0 +1,348 @@
+{
+  "threshold": 0.45,
+  "n_samples": 4229,
+  "da": {
+    "micro_p": 0.9513368983957219,
+    "micro_r": 0.955526909442475,
+    "micro_f1": 0.9534273004984191,
+    "macro_f1": 0.6771134547538447,
+    "exact_match": 0.8609600378340033
+  },
+  "slot": {
+    "entity_precision": 0.9760463943519919,
+    "entity_recall": 0.9880040837161818,
+    "entity_f1": 0.9819888381532217,
+    "slot_exact_match": 0.975880822889572,
+    "tp": 3871,
+    "pred_entities": 3966,
+    "gold_entities": 3918
+  },
+  "joint_exact_match": 0.8533932371719083,
+  "joint_score": 0.9677080693258204,
+  "per_domain": {
+    "bye": {
+      "da": {
+        "micro_p": 1.0,
+        "micro_r": 1.0,
+        "micro_f1": 1.0,
+        "macro_f1": 1.0,
+        "exact_match": 1.0
+      },
+      "slot": {
+        "entity_precision": 0.0,
+        "entity_recall": 0.0,
+        "entity_f1": 0.0,
+        "slot_exact_match": 1.0,
+        "tp": 0,
+        "pred_entities": 0,
+        "gold_entities": 0
+      }
+    },
+    "greet": {
+      "da": {
+        "micro_p": 1.0,
+        "micro_r": 1.0,
+        "micro_f1": 1.0,
+        "macro_f1": 1.0,
+        "exact_match": 1.0
+      },
+      "slot": {
+        "entity_precision": 0.0,
+        "entity_recall": 0.0,
+        "entity_f1": 0.0,
+        "slot_exact_match": 1.0,
+        "tp": 0,
+        "pred_entities": 0,
+        "gold_entities": 0
+      }
+    },
+    "thank": {
+      "da": {
+        "micro_p": 1.0,
+        "micro_r": 1.0,
+        "micro_f1": 1.0,
+        "macro_f1": 1.0,
+        "exact_match": 1.0
+      },
+      "slot": {
+        "entity_precision": 0.0,
+        "entity_recall": 0.0,
+        "entity_f1": 0.0,
+        "slot_exact_match": 1.0,
+        "tp": 0,
+        "pred_entities": 0,
+        "gold_entities": 0
+      }
+    },
+    "出租": {
+      "da": {
+        "micro_p": 0.99375,
+        "micro_r": 1.0,
+        "micro_f1": 0.9968652037617556,
+        "macro_f1": 0.9968152866242039,
+        "exact_match": 0.999527074958619
+      },
+      "slot": {
+        "entity_precision": 1.0,
+        "entity_recall": 1.0,
+        "entity_f1": 1.0,
+        "slot_exact_match": 1.0,
+        "tp": 156,
+        "pred_entities": 156,
+        "gold_entities": 156
+      }
+    },
+    "地铁": {
+      "da": {
+        "micro_p": 0.9522058823529411,
+        "micro_r": 1.0,
+        "micro_f1": 0.975517890772128,
+        "macro_f1": 0.9750712250712251,
+        "exact_match": 0.9973989122724048
+      },
+      "slot": {
+        "entity_precision": 0.9761904761904762,
+        "entity_recall": 0.984,
+        "entity_f1": 0.9800796812749003,
+        "slot_exact_match": 0.9992906124379286,
+        "tp": 123,
+        "pred_entities": 126,
+        "gold_entities": 125
+      }
+    },
+    "景点": {
+      "da": {
+        "micro_p": 0.9430071241094863,
+        "micro_r": 0.9695451040863531,
+        "micro_f1": 0.9560919977190648,
+        "macro_f1": 0.9412645901956623,
+        "exact_match": 0.9543627335067392
+      },
+      "slot": {
+        "entity_precision": 0.9812398042414355,
+        "entity_recall": 0.9933938893476466,
+        "entity_f1": 0.9872794419368076,
+        "slot_exact_match": 0.9933790494206668,
+        "tp": 1203,
+        "pred_entities": 1226,
+        "gold_entities": 1211
+      }
+    },
+    "酒店": {
+      "da": {
+        "micro_p": 0.93476465730801,
+        "micro_r": 0.9136400322841001,
+        "micro_f1": 0.9240816326530613,
+        "macro_f1": 0.5515458146031883,
+        "exact_match": 0.9314258689997635
+      },
+      "slot": {
+        "entity_precision": 0.9698492462311558,
+        "entity_recall": 0.9813559322033898,
+        "entity_f1": 0.9755686604886268,
+        "slot_exact_match": 0.9886497990068575,
+        "tp": 1158,
+        "pred_entities": 1194,
+        "gold_entities": 1180
+      }
+    },
+    "餐馆": {
+      "da": {
+        "micro_p": 0.9492583918813428,
+        "micro_r": 0.9526047786917352,
+        "micro_f1": 0.9509286412512219,
+        "macro_f1": 0.9295781715826603,
+        "exact_match": 0.9484511704894775
+      },
+      "slot": {
+        "entity_precision": 0.9738924050632911,
+        "entity_recall": 0.9879614767255217,
+        "entity_f1": 0.9808764940239044,
+        "slot_exact_match": 0.9917238117758336,
+        "tp": 1231,
+        "pred_entities": 1264,
+        "gold_entities": 1246
+      }
+    }
+  },
+  "per_label_da_best10": [
+    {
+      "label": "Request+酒店+酒店设施-租车",
+      "support": 1,
+      "p": 1.0,
+      "r": 1.0,
+      "f1": 1.0
+    },
+    {
+      "label": "Request+酒店+酒店设施-看护小孩服务",
+      "support": 2,
+      "p": 1.0,
+      "r": 1.0,
+      "f1": 1.0
+    },
+    {
+      "label": "Request+酒店+酒店设施-早餐服务",
+      "support": 1,
+      "p": 1.0,
+      "r": 1.0,
+      "f1": 1.0
+    },
+    {
+      "label": "Request+酒店+酒店设施-室外游泳池",
+      "support": 1,
+      "p": 1.0,
+      "r": 1.0,
+      "f1": 1.0
+    },
+    {
+      "label": "Request+酒店+酒店设施-国际长途电话",
+      "support": 1,
+      "p": 1.0,
+      "r": 1.0,
+      "f1": 1.0
+    },
+    {
+      "label": "Request+酒店+酒店类型",
+      "support": 67,
+      "p": 1.0,
+      "r": 1.0,
+      "f1": 1.0
+    },
+    {
+      "label": "Inform+酒店+酒店设施-残疾人设施",
+      "support": 10,
+      "p": 1.0,
+      "r": 1.0,
+      "f1": 1.0
+    },
+    {
+      "label": "Inform+地铁+目的地",
+      "support": 68,
+      "p": 1.0,
+      "r": 1.0,
+      "f1": 1.0
+    },
+    {
+      "label": "Inform+出租+目的地",
+      "support": 81,
+      "p": 1.0,
+      "r": 1.0,
+      "f1": 1.0
+    },
+    {
+      "label": "Inform+出租+出发地",
+      "support": 81,
+      "p": 1.0,
+      "r": 1.0,
+      "f1": 1.0
+    }
+  ],
+  "per_label_da_worst15": [
+    {
+      "label": "Inform+酒店+酒店设施-SPA",
+      "support": 4,
+      "p": 0.0,
+      "r": 0.0,
+      "f1": 0.0
+    },
+    {
+      "label": "Inform+酒店+酒店设施-免费国内长途电话",
+      "support": 0,
+      "p": 0.0,
+      "r": 0.0,
+      "f1": 0.0
+    },
+    {
+      "label": "Inform+酒店+酒店设施-公共区域提供wifi",
+      "support": 2,
+      "p": 0.0,
+      "r": 0.0,
+      "f1": 0.0
+    },
+    {
+      "label": "Inform+酒店+酒店设施-室外游泳池",
+      "support": 0,
+      "p": 0.0,
+      "r": 0.0,
+      "f1": 0.0
+    },
+    {
+      "label": "Inform+酒店+酒店设施-所有房间提供wifi",
+      "support": 3,
+      "p": 0.0,
+      "r": 0.0,
+      "f1": 0.0
+    },
+    {
+      "label": "Inform+酒店+酒店设施-收费停车位",
+      "support": 4,
+      "p": 0.0,
+      "r": 0.0,
+      "f1": 0.0
+    },
+    {
+      "label": "Inform+酒店+酒店设施-早餐服务免费",
+      "support": 2,
+      "p": 0.0,
+      "r": 0.0,
+      "f1": 0.0
+    },
+    {
+      "label": "Inform+酒店+酒店设施-温泉",
+      "support": 0,
+      "p": 0.0,
+      "r": 0.0,
+      "f1": 0.0
+    },
+    {
+      "label": "Inform+酒店+酒店设施-看护小孩服务",
+      "support": 0,
+      "p": 0.0,
+      "r": 0.0,
+      "f1": 0.0
+    },
+    {
+      "label": "Inform+酒店+酒店设施-租车",
+      "support": 5,
+      "p": 0.0,
+      "r": 0.0,
+      "f1": 0.0
+    },
+    {
+      "label": "Inform+酒店+酒店设施-西式餐厅",
+      "support": 0,
+      "p": 0.0,
+      "r": 0.0,
+      "f1": 0.0
+    },
+    {
+      "label": "Inform+酒店+酒店设施-部分房间提供wifi",
+      "support": 0,
+      "p": 0.0,
+      "r": 0.0,
+      "f1": 0.0
+    },
+    {
+      "label": "Inform+酒店+酒店设施-酒吧",
+      "support": 2,
+      "p": 0.0,
+      "r": 0.0,
+      "f1": 0.0
+    },
+    {
+      "label": "Request+酒店+酒店设施-SPA",
+      "support": 1,
+      "p": 0.0,
+      "r": 0.0,
+      "f1": 0.0
+    },
+    {
+      "label": "Request+酒店+酒店设施-免费市内电话",
+      "support": 0,
+      "p": 0.0,
+      "r": 0.0,
+      "f1": 0.0
+    }
+  ],
+  "general_micro_f1": 1.0
+}

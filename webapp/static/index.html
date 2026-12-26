@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CrossWOZ 智能生活助手 · JointBERT-CRF</title>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --panel: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --primary: #2f66f0;
+      --primary-dark: #1f53cf;
+      --primary-soft: #eef4ff;
+      --user-bubble: #2f66f0;
+      --shadow: 0 6px 24px rgba(31, 41, 55, 0.06);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+      background: var(--bg); color: var(--text); display: flex; flex-direction: column; height: 100vh;
+    }
+
+    /* 顶栏 */
+    .topbar {
+      background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border); padding: 12px 24px;
+      display: flex; align-items: center; justify-content: space-between; flex-shrink: 0; z-index: 10;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .logo {
+      width: 38px; height: 38px; border-radius: 11px;
+      background: linear-gradient(135deg, #2f66f0, #6a5af9);
+      color: #fff; font-weight: 700; font-size: 16px; display: flex; align-items: center; justify-content: center;
+    }
+    .brand h1 { font-size: 16px; font-weight: 600; letter-spacing: 0.3px; }
+    .brand p { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .top-actions { display: flex; align-items: center; gap: 14px; }
+    .status-pill {
+      display: flex; align-items: center; gap: 6px; font-size: 12px; color: #15803d;
+      background: #f0fdf4; border: 1px solid #bbf7d0; padding: 5px 10px; border-radius: 999px;
+    }
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: #22c55e; }
+    .btn-new {
+      border: 1px solid var(--border); background: #fff; color: #374151; font-size: 13px;
+      padding: 7px 14px; border-radius: 9px; cursor: pointer; transition: all .15s;
+    }
+    .btn-new:hover { border-color: var(--primary); color: var(--primary); }
+
+    /* 消息流 */
+    .chat-scroll { flex: 1; overflow-y: auto; padding: 24px 16px 12px; scroll-behavior: smooth; }
+    .chat-inner { max-width: 920px; margin: 0 auto; }
+
+    .welcome {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 18px;
+      padding: 26px 28px; margin-bottom: 22px; box-shadow: var(--shadow);
+    }
+    .welcome h2 { font-size: 19px; margin-bottom: 8px; }
+    .welcome p { font-size: 14px; color: var(--muted); line-height: 1.7; }
+    .examples { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 16px; }
+    .chip {
+      text-align: left; border: 1px solid #e8edf7; background: #f8faff; border-radius: 12px;
+      padding: 11px 13px; font-size: 13px; color: #344054; cursor: pointer; line-height: 1.45; transition: all .15s;
+    }
+    .chip:hover { border-color: var(--primary); background: var(--primary-soft); transform: translateY(-1px); }
+    .chip span { display: block; font-size: 11px; color: var(--primary); margin-bottom: 3px; font-weight: 500; }
+
+    .msg-row { display: flex; margin-bottom: 20px; gap: 10px; animation: fadeUp .22s ease-out; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    .msg-row.user { justify-content: flex-end; }
+    .avatar {
+      width: 32px; height: 32px; border-radius: 10px; flex-shrink: 0; margin-top: 2px;
+      background: linear-gradient(135deg, #2f66f0, #6a5af9); color: #fff; font-size: 12px; font-weight: 600;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .bubble {
+      max-width: 82%; border-radius: 16px; padding: 13px 16px; font-size: 14.5px; line-height: 1.72;
+      word-break: break-word;
+    }
+    .msg-row.user .bubble {
+      background: var(--user-bubble); color: #fff; border-top-right-radius: 5px;
+      box-shadow: 0 4px 14px rgba(47, 102, 240, 0.2);
+    }
+    .msg-row.assistant .bubble {
+      background: var(--panel); border: 1px solid var(--border); border-top-left-radius: 5px;
+      box-shadow: var(--shadow); min-width: 240px;
+    }
+    .reply-text { white-space: pre-line; }
+    .reply-text strong { color: #1d4ed8; font-weight: 600; }
+
+    /* 条件标签 */
+    .filters { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 10px; }
+    .filters-label { font-size: 11.5px; color: var(--muted); margin-right: 2px; }
+    .filter-tag {
+      font-size: 11.5px; background: var(--primary-soft); color: #2456d6;
+      border: 1px solid #d8e6ff; padding: 2px 9px; border-radius: 999px;
+    }
+    .filter-tag.ctx { background: #f0fdf4; color: #15803d; border-color: #bbf7d0; }
+
+    /* 结果卡片 */
+    .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+    .card {
+      border: 1px solid #edf0f5; border-radius: 12px; padding: 12px 14px; background: #fcfdff;
+      transition: box-shadow .15s, border-color .15s; display: flex; flex-direction: column;
+    }
+    .card:hover { border-color: #c7d7fe; box-shadow: 0 4px 14px rgba(47, 102, 240, 0.07); }
+    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .card-name { font-size: 14px; font-weight: 600; color: #1e293b; line-height: 1.4; }
+    .card-headline { font-size: 14px; font-weight: 600; color: #ea580c; white-space: nowrap; }
+    .card-sub { display: flex; align-items: center; gap: 8px; margin-top: 4px; font-size: 12px; color: var(--muted); }
+    .score-badge { color: #b45309; background: #fef3c7; padding: 0 6px; border-radius: 4px; font-weight: 600; font-size: 11.5px; }
+    .card-lines { margin-top: 8px; display: flex; flex-direction: column; gap: 3px; font-size: 12px; color: #475569; }
+    .card-line { display: flex; gap: 6px; }
+    .card-line .k { color: #94a3b8; flex-shrink: 0; }
+    .tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; }
+    .tag { font-size: 11px; background: #f1f5f9; color: #475569; padding: 2px 7px; border-radius: 5px; }
+
+    /* 模型解析折叠面板 */
+    .nlu-toggle {
+      margin-top: 11px; background: none; border: none; color: #64748b; font-size: 12px;
+      cursor: pointer; display: flex; align-items: center; gap: 5px; padding: 0;
+    }
+    .nlu-toggle:hover { color: var(--primary); }
+    .nlu-panel {
+      display: none; margin-top: 8px; background: #f8fafc; border: 1px solid #e2e8f0;
+      border-radius: 10px; padding: 10px 12px; font-size: 12px;
+    }
+    .nlu-panel.open { display: block; }
+    .nlu-cols { display: grid; grid-template-columns: 1.15fr 1fr; gap: 12px; }
+    .nlu-h { font-weight: 600; color: #334155; margin-bottom: 6px; font-size: 12px; }
+    .da-item { display: flex; justify-content: space-between; padding: 2px 0; color: #475569; gap: 8px; }
+    .da-prob { color: #2f66f0; font-variant-numeric: tabular-nums; flex-shrink: 0; }
+    .slot-item { color: #475569; padding: 2px 0; line-height: 1.5; }
+    .slot-type { color: #2f66f0; font-weight: 500; }
+    .nlu-foot { margin-top: 8px; padding-top: 6px; border-top: 1px dashed #e2e8f0; color: #94a3b8; font-size: 11px; }
+
+    /* 加载动画 */
+    .typing { display: flex; gap: 4px; padding: 4px 0; }
+    .typing i { width: 7px; height: 7px; border-radius: 50%; background: #94a3b8; animation: bounce 1.2s infinite; }
+    .typing i:nth-child(2) { animation-delay: .2s; }
+    .typing i:nth-child(3) { animation-delay: .4s; }
+    @keyframes bounce { 0%, 60%, 100% { transform: translateY(0); } 30% { transform: translateY(-5px); } }
+
+    /* 底部输入框 */
+    .composer-wrap {
+      background: linear-gradient(to top, var(--bg) 75%, rgba(245, 247, 251, 0));
+      padding: 8px 16px 14px; flex-shrink: 0;
+    }
+    .composer {
+      max-width: 920px; margin: 0 auto; background: #fff; border: 1.5px solid #d7e0f2;
+      border-radius: 18px; padding: 10px 12px 10px 18px; display: flex; align-items: flex-end; gap: 10px;
+      box-shadow: 0 8px 30px rgba(31, 41, 55, 0.08); transition: border-color .15s;
+    }
+    .composer:focus-within { border-color: var(--primary); }
+    .composer textarea {
+      flex: 1; border: none; outline: none; resize: none; font-size: 14.5px; line-height: 1.6;
+      max-height: 150px; font-family: inherit; background: transparent; color: var(--text);
+    }
+    .send-btn {
+      width: 40px; height: 40px; border-radius: 12px; border: none; background: var(--primary);
+      color: #fff; cursor: pointer; display: flex; align-items: center; justify-content: center;
+      transition: background .15s; flex-shrink: 0;
+    }
+    .send-btn:hover { background: var(--primary-dark); }
+    .send-btn:disabled { background: #cbd5e1; cursor: not-allowed; }
+    .composer-foot { max-width: 920px; margin: 7px auto 0; text-align: center; font-size: 11.5px; color: #9ca3af; }
+
+    @media (max-width: 680px) {
+      .cards, .examples, .nlu-cols { grid-template-columns: 1fr; }
+      .bubble { max-width: 92%; }
+      .status-pill { display: none; }
+      .brand p { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">JB</div>
+      <div>
+        <h1>CrossWOZ 智能生活助手</h1>
+        <p>JointBERT-CRF 对话理解引擎 · 意图识别 + 槽位抽取 + 数据库实时检索</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <div class="status-pill"><span class="dot"></span><span id="statusText">模型已就绪</span></div>
+      <button class="btn-new" id="btnNew">＋ 新对话</button>
+    </div>
+  </header>
+
+  <main class="chat-scroll" id="chatScroll">
+    <div class="chat-inner" id="chatInner">
+      <section class="welcome" id="welcomeCard">
+        <h2>你好，我可以帮你查餐馆、酒店、景点和地铁 👋</h2>
+        <p>直接在下方输入你的需求。你的每句话都会交给后端的 <strong>JointBERT-CRF</strong> 模型做对话行为识别与 CRF 槽位序列标注，再结合检索条件去 CrossWOZ 数据库查询真实结果。</p>
+        <div class="examples">
+          <button class="chip" data-q="帮我找一家人均消费100元以内、评分4.5分以上的烤鸭店"><span>餐馆推荐</span>帮我找一家人均消费100元以内、评分4.5分以上的烤鸭店</button>
+          <button class="chip" data-q="有没有带健身房和游泳池的酒店，预算300到500元"><span>酒店筛选</span>有没有带健身房和游泳池的酒店，预算300到500元</button>
+          <button class="chip" data-q="颐和园门票多少钱？"><span>景点查询</span>颐和园门票多少钱？</button>
+          <button class="chip" data-q="请问从颐和园到西直门坐地铁怎么去？"><span>地铁出行</span>请问从颐和园到西直门坐地铁怎么去？</button>
+          <button class="chip" data-q="我想吃干炸素丸子，推荐几家餐馆"><span>菜品搜索</span>我想吃干炸素丸子，推荐几家餐馆</button>
+          <button class="chip" data-q="故宫周边有什么酒店？"><span>周边查询</span>故宫周边有什么酒店？</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="composer-wrap">
+    <div class="composer">
+      <textarea id="inputBox" rows="1" placeholder="输入你的需求，例如：推荐一家人均消费80元以内的餐馆…（Enter 发送）"></textarea>
+      <button class="send-btn" id="btnSend" title="发送" aria-label="发送">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+      </button>
+    </div>
+    <div class="composer-foot">内容由 JointBERT-CRF 模型解析并检索 CrossWOZ 静态数据库生成 · 可展开每条回复查看模型原始输出</div>
+  </footer>
+
+  <script>
+    const chatInner = document.getElementById('chatInner');
+    const chatScroll = document.getElementById('chatScroll');
+    const inputBox = document.getElementById('inputBox');
+    const btnSend = document.getElementById('btnSend');
+    const btnNew = document.getElementById('btnNew');
+    const welcomeCard = document.getElementById('welcomeCard');
+    let sessionId = 's_' + Math.random().toString(36).slice(2, 10);
+    let sending = false;
+
+    // 初始化模型状态显示
+    fetch('/api/health').then(r => r.json()).then(d => {
+      if (d.status === 'ok') {
+        document.getElementById('statusText').textContent = `模型就绪 · ${d.device.toUpperCase()}`;
+      }
+    }).catch(() => {});
+
+    function escapeHtml(s) {
+      return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    }
+
+    function renderRichText(text) {
+      return escapeHtml(text).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+    }
+
+    function scrollBottom() {
+      requestAnimationFrame(() => { chatScroll.scrollTop = chatScroll.scrollHeight; });
+    }
+
+    function appendUser(text) {
+      if (welcomeCard) welcomeCard.style.display = 'none';
+      const row = document.createElement('div');
+      row.className = 'msg-row user';
+      row.innerHTML = `<div class="bubble">${escapeHtml(text)}</div>`;
+      chatInner.appendChild(row);
+      scrollBottom();
+    }
+
+    function appendTyping() {
+      const row = document.createElement('div');
+      row.className = 'msg-row assistant';
+      row.id = 'typingRow';
+      row.innerHTML = `<div class="avatar">JB</div><div class="bubble"><div class="typing"><i></i><i></i><i></i></div></div>`;
+      chatInner.appendChild(row);
+      scrollBottom();
+      return row;
+    }
+
+    function buildCardHtml(c) {
+      const score = c.score !== null && c.score !== undefined
+        ? `<span class="score-badge">★ ${Number(c.score).toFixed(1)}</span>` : '';
+      const lines = (c.lines || []).map(l =>
+        `<div class="card-line"><span class="k">${escapeHtml(l.label)}</span><span>${escapeHtml(l.value)}</span></div>`
+      ).join('');
+      const tags = (c.tags || []).map(t => `<span class="tag">${escapeHtml(t)}</span>`).join('');
+      return `<div class="card">
+        <div class="card-top">
+          <div class="card-name">${escapeHtml(c.name)}</div>
+          <div class="card-headline">${escapeHtml(c.headline || '')}</div>
+        </div>
+        <div class="card-sub"><span>${escapeHtml(c.domain)}</span>${score}</div>
+        <div class="card-lines">${lines}</div>
+        ${tags ? `<div class="tags">${tags}</div>` : ''}
+      </div>`;
+    }
+
+    function appendAssistant(data) {
+      const row = document.createElement('div');
+      row.className = 'msg-row assistant';
+      const filtersHtml = (data.filters && data.filters.length)
+        ? `<div class="filters"><span class="filters-label">检索条件</span>${data.filters.map(f => `<span class="filter-tag">${escapeHtml(f)}</span>`).join('')}${data.context_used ? '<span class="filter-tag ctx">已结合上下文</span>' : ''}</div>`
+        : '';
+      const cardsHtml = (data.cards && data.cards.length)
+        ? `<div class="cards">${data.cards.map(buildCardHtml).join('')}</div>` : '';
+
+      const intents = data.intents || [];
+      const daHtml = intents.length
+        ? intents.map(i => `<div class="da-item"><span>${escapeHtml(i.label)}</span><span class="da-prob">${(i.prob * 100).toFixed(1)}%</span></div>`).join('')
+        : '<div class="slot-item">无超过阈值的业务意图</div>';
+      const slots = data.crf_slots || [];
+      const slotHtml = slots.length
+        ? slots.map(s => `<div class="slot-item"><span class="slot-type">${escapeHtml(s.slot_type)}</span>：${escapeHtml(s.value)}</div>`).join('')
+        : '<div class="slot-item">CRF 未抽取出槽位</div>';
+
+      const uid = 'p_' + Math.random().toString(36).slice(2, 8);
+      row.innerHTML = `<div class="avatar">JB</div>
+        <div class="bubble">
+          <div class="reply-text">${renderRichText(data.reply || '')}</div>
+          ${filtersHtml}
+          ${cardsHtml}
+          <button class="nlu-toggle" data-target="${uid}">▸ 查看模型解析（意图 ${intents.length} 项 · CRF 槽位 ${slots.length} 个）</button>
+          <div class="nlu-panel" id="${uid}">
+            <div class="nlu-cols">
+              <div><div class="nlu-h">BERT 意图头（127 维多标签）</div>${daHtml}</div>
+              <div><div class="nlu-h">CRF 槽位层（107 维 BIO 解码）</div>${slotHtml}</div>
+            </div>
+            <div class="nlu-foot">本句模型解析耗时 ${data.nlu_ms || '-'} ms · 意图判定阈值 ${data.threshold != null ? data.threshold : '-'}（验证集调优）</div>
+          </div>
+        </div>`;
+      chatInner.appendChild(row);
+      row.querySelector('.nlu-toggle').addEventListener('click', function () {
+        const panel = document.getElementById(this.dataset.target);
+        const open = panel.classList.toggle('open');
+        this.textContent = (open ? '▾ 收起模型解析' : `▸ 查看模型解析（意图 ${intents.length} 项 · CRF 槽位 ${slots.length} 个）`);
+        scrollBottom();
+      });
+      scrollBottom();
+    }
+
+    async function sendMessage(text) {
+      text = (text || inputBox.value).trim();
+      if (!text || sending) return;
+      sending = true;
+      btnSend.disabled = true;
+      inputBox.value = '';
+      inputBox.style.height = 'auto';
+      appendUser(text);
+      const typingRow = appendTyping();
+      try {
+        const resp = await fetch('/api/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ session_id: sessionId, message: text })
+        });
+        const data = await resp.json();
+        typingRow.remove();
+        if (data.error) {
+          appendAssistant({ reply: '出错了：' + data.error });
+        } else {
+          appendAssistant(data);
+        }
+      } catch (err) {
+        typingRow.remove();
+        appendAssistant({ reply: '网络请求失败，请确认后端服务正在运行。' });
+      } finally {
+        sending = false;
+        btnSend.disabled = false;
+        inputBox.focus();
+      }
+    }
+
+    btnSend.addEventListener('click', () => sendMessage());
+    inputBox.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' && !e.shiftKey) {
+        e.preventDefault();
+        sendMessage();
+      }
+    });
+    inputBox.addEventListener('input', () => {
+      inputBox.style.height = 'auto';
+      inputBox.style.height = Math.min(inputBox.scrollHeight, 150) + 'px';
+    });
+    document.querySelectorAll('.chip').forEach(btn => {
+      btn.addEventListener('click', () => sendMessage(btn.dataset.q));
+    });
+    btnNew.addEventListener('click', async () => {
+      try { await fetch('/api/reset', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ session_id: sessionId }) }); } catch (e) {}
+      sessionId = 's_' + Math.random().toString(36).slice(2, 10);
+      chatInner.innerHTML = '';
+      chatInner.appendChild(welcomeCard);
+      welcomeCard.style.display = '';
+      inputBox.focus();
+    });
+
+    // 支持通过 URL 参数 ?demo=...（可重复多个）串行自动发送演示消息；&expand=1 时自动展开模型解析面板
+    const params = new URLSearchParams(location.search);
+    const demoList = params.getAll('demo');
+    const autoExpand = params.get('expand') === '1';
+    if (demoList.length) {
+      (async () => {
+        for (const q of demoList) {
+          await sendMessage(q);
+          if (autoExpand) {
+            const toggles = document.querySelectorAll('.nlu-toggle');
+            const last = toggles[toggles.length - 1];
+            if (last) last.click();
+          }
+          await new Promise(r => setTimeout(r, 250));
+        }
+      })();
+    }
+  </script>
+</body>
+</html>

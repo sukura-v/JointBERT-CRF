@@ -1,0 +1,173 @@
+{
+  "best_epoch": 4,
+  "best_threshold": 0.5,
+  "val_metrics": {
+    "threshold": 0.5,
+    "n_samples": 4229,
+    "da": {
+      "micro_p": 0.9573613974178149,
+      "micro_r": 0.9478998818347836,
+      "micro_f1": 0.9526071467127281,
+      "macro_f1": 0.6410061603212128,
+      "exact_match": 0.8581224875857176
+    },
+    "slot": {
+      "entity_precision": 0.9743267052605085,
+      "entity_recall": 0.9880040837161818,
+      "entity_f1": 0.981117729058421,
+      "slot_exact_match": 0.975407897848191,
+      "tp": 3871,
+      "pred_entities": 3973,
+      "gold_entities": 3918
+    },
+    "joint_exact_match": 0.8510286119650036,
+    "joint_score": 0.9668624378855746,
+    "per_domain": {
+      "bye": {
+        "da": {
+          "micro_p": 1.0,
+          "micro_r": 1.0,
+          "micro_f1": 1.0,
+          "macro_f1": 1.0,
+          "exact_match": 1.0
+        },
+        "slot": {
+          "entity_precision": 0.0,
+          "entity_recall": 0.0,
+          "entity_f1": 0.0,
+          "slot_exact_match": 1.0,
+          "tp": 0,
+          "pred_entities": 0,
+          "gold_entities": 0
+        }
+      },
+      "greet": {
+        "da": {
+          "micro_p": 1.0,
+          "micro_r": 1.0,
+          "micro_f1": 1.0,
+          "macro_f1": 1.0,
+          "exact_match": 1.0
+        },
+        "slot": {
+          "entity_precision": 0.0,
+          "entity_recall": 0.0,
+          "entity_f1": 0.0,
+          "slot_exact_match": 1.0,
+          "tp": 0,
+          "pred_entities": 0,
+          "gold_entities": 0
+        }
+      },
+      "thank": {
+        "da": {
+          "micro_p": 1.0,
+          "micro_r": 1.0,
+          "micro_f1": 1.0,
+          "macro_f1": 1.0,
+          "exact_match": 1.0
+        },
+        "slot": {
+          "entity_precision": 0.0,
+          "entity_recall": 0.0,
+          "entity_f1": 0.0,
+          "slot_exact_match": 1.0,
+          "tp": 0,
+          "pred_entities": 0,
+          "gold_entities": 0
+        }
+      },
+      "出租": {
+        "da": {
+          "micro_p": 0.99375,
+          "micro_r": 1.0,
+          "micro_f1": 0.9968652037617556,
+          "macro_f1": 0.9968152866242039,
+          "exact_match": 0.999527074958619
+        },
+        "slot": {
+          "entity_precision": 1.0,
+          "entity_recall": 1.0,
+          "entity_f1": 1.0,
+          "slot_exact_match": 1.0,
+          "tp": 156,
+          "pred_entities": 156,
+          "gold_entities": 156
+        }
+      },
+      "地铁": {
+        "da": {
+          "micro_p": 0.9664179104477612,
+          "micro_r": 1.0,
+          "micro_f1": 0.9829222011385199,
+          "macro_f1": 0.9826414326414327,
+          "exact_match": 0.9983447623551667
+        },
+        "slot": {
+          "entity_precision": 0.9841269841269841,
+          "entity_recall": 0.992,
+          "entity_f1": 0.9880478087649401,
+          "slot_exact_match": 0.999527074958619,
+          "tp": 124,
+          "pred_entities": 126,
+          "gold_entities": 125
+        }
+      },
+      "景点": {
+        "da": {
+          "micro_p": 0.9487082066869301,
+          "micro_r": 0.9626060138781805,
+          "micro_f1": 0.9556065824722542,
+          "macro_f1": 0.9391511439335799,
+          "exact_match": 0.9541262709860487
+        },
+        "slot": {
+          "entity_precision": 0.9788789601949635,
+          "entity_recall": 0.9950454170107349,
+          "entity_f1": 0.9868959868959868,
+          "slot_exact_match": 0.9933790494206668,
+          "tp": 1205,
+          "pred_entities": 1231,
+          "gold_entities": 1211
+        }
+      },
+      "酒店": {
+        "da": {
+          "micro_p": 0.942869234024545,
+          "micro_r": 0.8991121872477804,
+          "micro_f1": 0.920470977070853,
+          "macro_f1": 0.49880377751878924,
+          "exact_match": 0.9304800189170016
+        },
+        "slot": {
+          "entity_precision": 0.9681475272422464,
+          "entity_recall": 0.9788135593220338,
+          "entity_f1": 0.9734513274336284,
+          "slot_exact_match": 0.9881768739654765,
+          "tp": 1155,
+          "pred_entities": 1193,
+          "gold_entities": 1180
+        }
+      },
+      "餐馆": {
+        "da": {
+          "micro_p": 0.9556786703601108,
+          "micro_r": 0.9459459459459459,
+          "micro_f1": 0.9507874015748031,
+          "macro_f1": 0.9297273883017806,
+          "exact_match": 0.9493970205722393
+        },
+        "slot": {
+          "entity_precision": 0.9715864246250987,
+          "entity_recall": 0.9879614767255217,
+          "entity_f1": 0.9797055312375647,
+          "slot_exact_match": 0.991487349255143,
+          "tp": 1231,
+          "pred_entities": 1267,
+          "gold_entities": 1246
+        }
+      }
+    }
+  },
+  "train_time_seconds": 682.3
+}
